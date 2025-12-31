@@ -1,0 +1,118 @@
+---
+title: "AQ 399--Research Project"
+subtitle: "Introduction to Research Project"
+author: "Nyamisi Peter"
+date: "today"
+format: 
+    revealjs:
+      standalone: true
+      embed-resources: true
+      reference-location: document
+      theme: serif
+      highlight-style: ayu-mirage
+execute: 
+  echo: false
+  warning: false
+  message: false
+  comment: ""
+
+slide-number: true
+theme: "journal"
+code-fold: false
+scrollable: true
+code-line-numbers: true
+css: ../style.css
+---
+
+## [Overview of Research Project]{style="background: #45303eff; color: #f7e704ff"}
+
+- The research project is a comprehensive course designed to help students
+  apply research methodologies to real-world problems.
+- It involves identifying a research problem, conducting a literature review,
+  designing a study, collecting and analyzing data, and presenting findings.
+- The project encourages critical thinking, problem-solving, and effective communication skills.
+- Students will work independently with assistance from their supervisors and peers.
+
+## [What is Research?]{style="background: #45303eff; color: #f7e704ff"}
+
+- Research is systematic and logical process that aims to answer questions, solve problems and expand our knowledge. 
++ It involves  problem formulation, data collection, organization, processing, analyzing, visualizing and interpreting data. 
+
+## [Project Objectives]{style="background: #45303eff; color: #f7e704ff"}
+
+**Primary Objectives:**
+
+- Apply rigorous research methodologies to real-world aquatic science problems
+- Develop and test hypotheses related to aquatic sciences and its related fields
+- Conduct comprehensive literature reviews to synthesize existing knowledge
+
+## [Project Objectives...]{style="background: #45303eff; color: #f7e704ff"}
+
+**Secondary Objectives:**
+
+- Design appropriate research studies with clear methodology and data collection plans
+- Collect, manage, and analyze aquatic science data using statistical methods
+- Interpret results and discuss implications for conservation and management
+- Communicate findings effectively through written reports and oral presentations
+
+
+## [Importance of research projects]{style="background: #45303eff; color: #f7e704ff"}
+
+
+- Research projects are essential for advancing knowledge and understanding in various fields.
+- They provide opportunities for students to develop critical thinking, problem-solving, and communication skills.
+- Research projects can lead to new discoveries, innovations, and solutions to real-world problems.
+- They also contribute to the academic and professional development of students.
+
+## [Research ethics and integrity]{style="background: #45303eff; color: #f7e704ff"}
+
+- Research ethics and integrity are crucial components of any research project.
+- Students must adhere to ethical guidelines and principles when conducting research, including obtaining informed consent from participants, ensuring confidentiality, and avoiding plagiarism.
+- It is essential to maintain honesty and transparency in data collection, analysis, and reporting of findings.
+- Students should also be aware of potential conflicts of interest and address them appropriately.
+
+## [Course Structure]{style="background: #45303eff; color: #f7e704ff"}
+
+
+- The research project course is structured into several modules, each focusing on different aspects of the research process.
+- Students will work on their research projects throughout the course, with regular check-ins and feedback from their supervisors.
+- The course culminates in a proposal and final presentation and report of the research findings.
+
+## [Project Phases and Timeline]{style="background: #45303eff; color: #f7e704ff"}
+
+- Complete all project phases over two semesters with regular supervisor feedback
+- First semester will focus on proposal development, literature review, and study design
+- After proposal writting, students will present their proposals to the members of the school and will be graded based on their score
+- Second semester will involve data collection, analysis, and final report preparation
+- Final presentations will be conducted after completion of their research project during the second semester
+- Each phase has specific milestones and deadlines to ensure timely progress and completion
+- Submission of a well-structured report will be conducted two weeks before the University Examination of the second semester
+
+
+
+## [Getting Started]{style="background: #45303eff; color: #f7e704ff"}
+
+- To get started with the research project, students should begin by identifying a research topic of interest.
+- They should conduct a preliminary literature review to understand the existing research in the field and identify gaps.
+- Students should also consider the feasibility of their research project, including available resources, time constraints, and ethical considerations.
+- It is essential to communicate with supervisors and seek guidance throughout the research process.
+
+## [Understanding the research process]{style="background: #45303eff; color: #f7e704ff"}
+
+The scientific research process is a systematic and iterative approach to investigating questions and solving problems:
+
+1. **Observation & Question Formation** - Identify phenomena and formulate research questions based on observations
+1. **Literature Review** - Examine existing knowledge, theories, and findings related to your research question
+1. **Hypothesis Development** - Propose testable predictions based on existing theory and evidence
+1. **Research Design** - Plan methodology, sample size, data collection methods, and analysis approach
+1. **Data Collection** - Gather empirical data systematically using appropriate methods and instruments
+1. **Data Analysis** - Organize, examine, and interpret data using statistical and qualitative methods
+1. **Results Interpretation** - Draw conclusions about whether hypotheses are supported by evidence
+1. **Discussion** - Compare findings with existing literature, discuss implications, limitations, and future directions
+1. **Communication** - Share findings through reports, presentations, and peer review for scientific community scrutiny
+
+## [Key Principles]{style="background: #45303eff; color: #f7e704ff"}
+
+- Objectivity and transparency in all phases
+- Reproducibility and peer review for validation
+- Iterative process that may require refinement and additional studies

@@ -1,0 +1,311 @@
+---
+title: "AQ 399--Research Project"
+subtitle: "Research Proposal Writting"
+author: "Nyamisi Peter"
+date: "today"
+format: 
+    revealjs:
+      standalone: true
+      embed-resources: true
+      reference-location: document
+      theme: serif
+      highlight-style: ayu-mirage
+execute: 
+  echo: false
+  warning: false
+  message: false
+  comment: ""
+
+slide-number: true
+theme: "journal"
+code-fold: false
+scrollable: true
+code-line-numbers: true
+css: ../style.css
+---
+
+## [What is a Research Proposal]{style="background: #1c1c3aff; color: #e8ecf4ff"}
+
++ A research proposal is a detailed plan that outlines goals of a research project, significance of that project and methodology that will be used in the project. 
++ A research proposal is a first step that translates an idea into a structured, well-reasoned, and actionable plan for a research project.
+
+## [Purpose of a Research Proposal]{style="background: #1c1c3aff; color: #e8ecf4ff"}
+
+- To clearly define research objectives and questions.
+- To justify the significance and relevance of the research.
+- To outline the methodology and approach for conducting the research.
+- To secure funding or approval for the research project.
+- To provide a roadmap for the research process.
+
+## [Key Components of a Research Proposal]{style="background: #1c1c3aff; color: #e8ecf4ff"}
+
+A proposals **MUST** include the following;
+
+- Title
+- Introduction
+
+    - General introduction and background
+    - Problem statement
+    - Research objectives
+    - Research questions/Hypotheses
+    - Significance of the study
+    - Literature review
+- Materials and Methods
+
+    - Study area description
+    - Study design
+    - Data collection methods
+    - Data analysis methods
+-   Financial Budget
+-   Timeline (time frame)
+-   References
+
+## [Title]{style="background: #1c1c3aff; color: #e8ecf4ff"}
+
+- The title should be concise, descriptive, and informative.
+- It should clearly reflect the main focus of the research.
+- From the title, the reader should be able to predict fairly accurately what the project will be about.
+- Avoid using jargon or overly technical terms.
+
+## [Title]{style="background: #1c1c3aff; color: #e8ecf4ff"}
+
+**Examples of titles**
+
+1. Spatial and temporal variation of seagrass species along Dar es Salaam and Tanga coastal waters
+1. Influence physical chemical variables on the distribution and abundance of plankton along Dar es Salaam
+1. Effects of feeding intesity on growth performance of Tilapia fishes
+1. Assessing the impact of climate change on fish population dynamics in Lake Victoria"
+
+## [Introduction]{style="background: #1c1c3aff; color: #e8ecf4ff"}
+  
+- This section must include the following:
+  
+  + General introduction
+  + Statement of Research Problem
+  + Objectives of the research
+  + Hypotheses/Research questions
+  + Significance of the study
+  + Literature Review
+
+## [General Introduction]{style="background: #1c1c3aff; color: #e8ecf4ff"}
+
+The General Introduction sets the context and foundation for your research. It should:
+
+**1. Provide Background Information**
+
+- Explain the broader topic and why it matters in in the field
+- Discuss the significance of the subject in the field of study
+- Introduce key concepts, theories, and frameworks relevant to your research
+
+**2. Summarize Existing Literature**
+
+- Review what other researchers have discovered about this topic
+- Highlight major findings, trends, and established knowledge in the field
+- Identify the most relevant and recent studies
+
+## [General Introduction...]{style="background: #1c1c3aff; color: #e8ecf4ff"}
+
+**3. Identify the Knowledge Gap**
+
+- Point out what is still unknown or unexplained
+- Explain what previous studies have missed or left unresolved
+- Demonstrate how your research will fill this gap (most critical part)
+
+**4. State Your Research Contribution**
+
+- Briefly explain how your research addresses the identified gap
+- Connect the gap to your specific research question or hypothesis
+- Establish the relevance and necessity of your study
+
+## [General Introduction...]{style="background: #1c1c3aff; color: #e8ecf4ff"}
+
+**Example:**
+
+"Seagrass ecosystems are vital nurseries for commercially important fish species. Previous studies have documented seagrass distribution along coastal Tanzania, but temporal variation in species composition remains poorly understood. This study will examine seasonal changes in seagrass communities to inform conservation strategies."
+
+
+## [Statement of Research Problem]{style="background: #1c1c3aff; color: #e8ecf4ff"}
+
++ The Statement of Research Problem is much more focused and direct.
++ Its purpose is to clearly and explicity declare the specific problem that the research will investigate. 
++ It is not about the general topic, but about a precise issue that needs to be solved or understood.
+
+## [Statement of Problem..]{style="background: #1c1c3aff; color: #e8ecf4ff"}
+
++ The Statement of the Problem must:
+
+  + Identify the problem
+  + Make a clear statement that a problem exists -- Be direct and unambiguous.
+  + Provide evidence -- Support your claim with data, citations, or observations that prove the problem is real and significant.
+  + Show a trend -- If possible, present evidence of a trend that has led to the problem.
+  + Discuss causes -- Briefly mention the factors that are believed to be causing the problem.
+
+## [Statement of Problem..]{style="background: #1c1c3aff; color: #e8ecf4ff"}
+
+::: {.callout-important}
++ The General Introduction shows what is known and what is missing, leading them toward the problem. 
++ The Statement of Research Problem then focus on specific issue, defines it precisely, and justifies why it needs to be studied.
+:::
+
++ Example:
+
+"Despite the recognized importance of seagrass ecosystems, there is a lack of comprehensive data on their seasonal dynamics along the Tanzanian coast. This knowledge gap hampers effective management and conservation efforts, as seasonal variations may significantly influence fish nursery habitats. Addressing this problem is crucial for sustaining fisheries and biodiversity in the region."
+
+## [Objectives of the research]{style="background: #1c1c3aff; color: #e8ecf4ff"}
+
+- This outline where the project is headed and what will be accomplished.
+- Objectives should directly address the problem mentioned in the problem statement. 
+- They should be very specific. 
+- It includes both general and specific objectives.
+
+## [General objective]{style="background: #1c1c3aff; color: #e8ecf4ff"}
+
+- The general objective is what you want to achieve in your project. 
+- This is the main goal or aim of your research project.
++ Example
+1. To assess the spatial and temporal variation of seagrass along Dar es Salaam and Tanga coastal waters
+1. To investigate the influence of physical chemical variables on the distribution and abundance of plankton along Dar es Salaam
+1. To assess the effects of feeding intesity on growth performance of Tilapia fishes
+
+## [Specific objectives]{style="background: #1c1c3aff; color: #e8ecf4ff"}
+
+- The specific objectives are the building blocks of the general objective.
+- These are activities which will be done in your research.
++ Example
+
+1. To determine variation of seagrass species at Dar es Salaam and Tanga
+1. To determine seagrass percentage cover during the northeast and south east monsoon season at Dar es Salaam and Tanga coastal waters
+1. To determine the pressures on seagrass species at Dar es Salaam and Tanga
+
+## [Hypotheses/Research questions]{style="background: #1c1c3aff; color: #e8ecf4ff"}
+
+- When writing your proposal, you may either use hypothesis or research question.
+- A hypothesis is an assumption that is made based on some evidence of your research. 
+- A research hypothesis is the one which will be tested during data analysis.
+- In scientific research, hypotheses are normally stated in ***NULL*** and not in Alternative form.
+
+## [Hypotheses/Research questions...]{style="background: #1c1c3aff; color: #e8ecf4ff"}
+
+- A research question is a question that a study or research project aims to answer.
+- This question often addresses an issue or a problem, which, through analysis and interpretation of data, is answered in conclusion of the study.
+- **Every specific objective, must have its own hypothesis or research question**
+
+## [Hypotheses/Research questions...]{style="background: #1c1c3aff; color: #e8ecf4ff"}
+
++ Examples of Hypotheses
+
+1. There is no significant difference in seagrass species composition between Dar es Salaam and Tanga coastal waters
+1. There is no significant difference in seagrass  percentage cover during the northeast and south east monsoon season between Dar es Salaam and Tanga coastal waters
+
+## [Hypotheses/Research questions...]{style="background: #1c1c3aff; color: #e8ecf4ff"}
+
++ Examples of research questions
+
+1. What is the difference in seagrass species at Dar es Salaam and Tanga?
+1. What is the difference in seagrass  percentage cover between northeast and south east monsoon season at Dar es Salaam and Tanga?
+1. What are pressures on seagrass species at Dar es Salaam and Tanga?
+
+
+## [Significance of the study]{style="background: #1c1c3aff; color: #e8ecf4ff"}
+
+- Significance of the study refers to the importance of your research.
+- While stating the significance, you must highlight the contribution or benefits of your research in science and in society. 
+- Start with broader importance, and narrowing it down to demonstrate the specific group that will benefit from your research.
+
+## [Literature Review]{style="background: #1c1c3aff; color: #e8ecf4ff"}
+
+- A literature review is a comprehensive summary of previous research on a topic. 
+- The literature review surveys scholarly articles, books, and other sources relevant to a particular area of research. 
+- The review should enumerate, describe, summarize, objectively evaluate and clarify this previous research. 
+
+## [Literature Review..]{style="background: #1c1c3aff; color: #e8ecf4ff"}
+
+- It should give a theoretical base for the research and help the author determine the nature of the research.  
+- The literature review acknowledges (citing) the work of previous researchers. 
+- It is assumed that by mentioning a previous work in the field of study, that the author has read, evaluated, and assimilated that work into the work at hand.
+
+## [Materials and Methods]{style="background: #1c1c3aff; color: #e8ecf4ff"}
+
+- This section gives details on the materials and methods proposed that will be used when conducting the research. 
+- The materials are tools, raw materials, subject and/or important chemicals used in your experiments.
+- Basically these are important details of **WHAT** you use in your research. 
+- The methods is **HOW** you conduct the research. 
+
+## [Materials and Methods...]{style="background: #1c1c3aff; color: #e8ecf4ff"}
+
+- It describes all the steps or procedures that will be done in order to achieve the research objectives, including the experimental design and data analysis.
+- This section must include the following;
+
+## [Study site or area]{style="background: #1c1c3aff; color: #e8ecf4ff"}
+
+- This describe the location(s) where the proposed research will be carried out.
+- The details of the conditions and geographical characteristics and the map of the an area should also be included in this section. 
+
+##	[Experimental design or sampling design]{style="background: #1c1c3aff; color: #e8ecf4ff"}
+
+- This is the step by step descriptions of where and how the experiment or the study will be conducted. 
+- This is the setup of your research experiment.
+- Explain how you will design your study or experiment, how often (frequency) will data be collected and for how long you will be collecting data. 
+
+##	[Experimental design or sampling design...]{{style="background: #1c1c3aff; color: #e8ecf4ff"}
+
+- This section should be described precisely and in details; it must be reproducible. 
+- If questionnaires will be used, samples of the proposed questionnaires should be presented.
+
+## [Data collection]{style="background: #1c1c3aff; color: #e8ecf4ff"}
+
+- Explain the type of data/variable which you will collected. 
+- Show the technique that will be used to collect data. 
+- If you are using a method that has been validated; state the method and cite the author.
+- In case new methods or technique have been developed; describe it in details. 
+
+##	[Data analysis]{style="background: #1c1c3aff; color: #e8ecf4ff"}
+
+- Data analysis is a process of cleaning, transforming, presenting, visualizing and modeling data to discover useful information for decision-making.
+- It involves statistical analyses in order to draw conclusion based on your research objectives and hypotheses. 
+- There are two types of statistical analysis -- **Descriptive statistics** and **Inferential statistics**
+- Descriptive statistics describes nature of the data or gives a summary of the data.
+
+##	[Data analysis...]{style="background: #1c1c3aff; color: #e8ecf4ff"}
+
+-  Descriptive statistics shows distribution and variation of the data.
+- However, you can not make conclusion based on this type of statistics.
+- Inferential statistics is the type of statistics used to draw conclusion. 
+- There are different types of inferential statistics; some are **parametric** such as t-test, ANOVA while some are **non-parametric** such as Man-whitney test and Kruskal-wallis.
+
+##	[Data analysis...]{style="background: #1c1c3aff; color: #e8ecf4ff"}
+
+- This section is very important when preparing your research proposal.
+- State the type of statistical test which you will use to test each hypothesis. 
+- The type of statistical software which you are going to use during analysis also have to be shown in this section.
+
+## [Other relevant information]{style="background: #1c1c3aff; color: #e8ecf4ff"}
+
+
++ These includes:
+  + Work plan or Timeframe
+  + Budgeting and Financial arrangements
+
+## [Work plan or Timeframe]{style="background: #1c1c3aff; color: #e8ecf4ff"}
+
+- A work plan is a schedule, chart or graph that summarizes different activities of a research project.
+- Every activity of your research must be included in this section from formulation of the research title to the final submission of the report.
+
+## [Budgeting and Financial arrangements]{style="background: #1c1c3aff; color: #e8ecf4ff"}
+
+- Financial budget will include all the cost needed to conduct and complete the study. 
+- Total amount of cost should be broken up into specific amount.
+
+## [References]{style="background: #1c1c3aff; color: #e8ecf4ff"}
+
+- The reference section must contain an alphabetical list of all references cited in the text. 
+
+- [Use Tanzania Journal of Science](https://www.ajol.info/index.php/tjs/about/submissions) referencing style to cite and list the references. 
+
+::: {.callout-note}
+- All references cited in the document **MUST** appear in the reference list, and all in the reference list **MUST** be cited in the document.
+:::
+
+
+
+

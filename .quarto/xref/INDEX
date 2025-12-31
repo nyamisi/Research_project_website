@@ -1,0 +1,44 @@
+{
+  "about.qmd": {
+    "about.html": "9a15f2e0"
+  },
+  "index.qmd": {
+    "index.html": "41b8e114"
+  },
+  "lectures/01-title-introduction.qmd": {
+    "01-title-introduction.html": "31229c3a"
+  },
+  "lectures/03-hypothesis.qmd": {
+    "03-hypothesis.html": "77e6cbe2"
+  },
+  "lectures/04-methodology.qmd": {
+    "04-methodology.html": "f4d7a3d1"
+  },
+  "lectures/05-results.qmd": {
+    "05-results.html": "edbde06e"
+  },
+  "lectures/06-discussion.qmd": {
+    "06-discussion.html": "1171043f"
+  },
+  "lectures/07-conclusion.qmd": {
+    "07-conclusion.html": "60645e78"
+  },
+  "Resources/data.qmd": {
+    "data.html": "01af34d7"
+  },
+  "Resources/glossary.qmd": {
+    "glossary.html": "4e295863"
+  },
+  "lectures/01_intro_research_project.qmd": {
+    "01_intro_research_project.html": "c080e55d"
+  },
+  "lectures/02_research_proposal_writing.qmd": {
+    "02_research_proposal_writing.html": "899bdf6e"
+  },
+  "lectures/03_data_types.qmd": {
+    "03_data_types.html": "8ba9f449"
+  },
+  "lectures/04_inferential.qmd": {
+    "04_inferential.html": "f03de980"
+  }
+}

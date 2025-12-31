@@ -1,0 +1,252 @@
+---
+title: "AQ 399--Research Project"
+subtitle: "Inferential Statistics: Parametric Vs Non-Parametric Tests"
+author: "Nyamisi Peter"
+date: "2025-12-20"
+format: 
+    revealjs:
+      standalone: true
+      embed-resources: true
+      reference-location: document
+      theme: serif
+      highlight-style: ayu-mirage
+execute: 
+  echo: false
+  warning: false
+  message: false
+  comment: ""
+
+slide-number: true
+theme: "journal"
+code-fold: false
+scrollable: true
+code-line-numbers: true
+css: ../style.css
+---
+
+
+```{r}
+require(tidyverse)
+```
+
+
+## [Types of statistics]{style="background: #1c1c3aff; color: #e8ecf4ff"}
+
+1. Descriptive statistics
+1. Inferential statistics
+
+## [Descriptive statistics]{style="background: #1c1c3aff; color: #e8ecf4ff"}
+
++ Used to summarize and describe the main features of a dataset.
++ Common descriptive statistics include measures of central tendency (mean, median, mode) and measures of variability (range, variance, standard deviation).
++ They provide a way to present data in a meaningful way, making it easier to understand patterns and trends.
++ However, they do not allow for making inferences (conclusions) or predictions about a larger population based on the sample data.
+
+## [Inferential statistics]{style="background: #1c1c3aff; color: #e8ecf4ff"}
+
+- Used to draw conclusions about a population based on a sample of data.
+- Common inferential statistics include hypothesis testing, confidence intervals, and regression analysis.
+- They allow researchers to make predictions and generalizations about a larger population based on the sample data.
+
+
+## [Parametric Vs. Non-parametric]{style="background: #1c1c3aff; color: #e8ecf4ff"}
+
+- Most of inferential statistics falls either in; 
+
+  - Parametric i.e t-test, ANOVA 
+  - Non-parametric i.e Man-whitney test and Kruskal-wallis.
++ The two (parametric & non parametric) use either numeric or integer data type
++ **Parameter** is any numerical quantity that characterize a given population
+- **Statistic** is any numerical quantity that characterize a given sample drawn from the population
+
+## [Parametric tests]{style="background: #1c1c3aff; color: #e8ecf4ff"}
+
++ Normally involve data expressed as numerical or integer and are restricted to data that;
+
+1. Show normal distribution patterns
+1. Independent of one another
+1. Are of the same continuous scale of measurement (i.e cm, km, kg)
+1. Have homogeneity of variance (i.e similar variance) -- for ANOVA
+
+## [Advantages of Parametric tests]{style="background: #1c1c3aff; color: #e8ecf4ff"}
+
+1. More powerful: When assumptions are met, parametric tests are more likely to detect a real effect than non-parametric tests.
+1. More efficient: need smaller sample sizes to achieve the same level of power as non-parametric tests.
+1. Estimates population parameters: provide estimates of population mean, variance, and other parameters for further analysis.
+
+## [Disadvantages of Parametric tests]{style="background: #1c1c3aff; color: #e8ecf4ff"}
+
+1. Sensitive to assumptions: can produce misleading results if assumptions are not met.
+1. Limited flexibility: are confined to the specific probability distribution.
+1. Sensitive to outliers.
+1. May not capture complex relationships: are not ideal for capturing complex non-linear relationships
+1. It is affected by small sample sizes.
+  
+  
+## [Non-parametric test]{style="background: #1c1c3aff; color: #e8ecf4ff"}
+
++ There may be a situation when the data can not meet the assumptions and conditions
++ Thus can not use parametric statistical procedure
++ In such situation, we are bound to apply a non-parametric test
+
+## [Non-parametric test]{style="background: #1c1c3aff; color: #e8ecf4ff"}
+
++ Assumption free (Do not depend on data that are normally distributed)
++ Do not depend on any distribution of the population
++ Deals with small sample sizes
++ Are user friendly compared with parametric test
+
+## [Advantages of Non-Parametric Methods]{style="background: #1c1c3aff; color: #e8ecf4ff"}
+
+1. Robust to outliers: are not affected by outliers making them reliable for even noisy data.
+1. Widely applicable: can be used with a variety of data types, including ordinal, nominal, and continuous data.
+1. Easy to implement: are widely used making them suitable for a wide range of users.
+
+## [Disadvantages of Non-Parametric Methods]{style="background: #1c1c3aff; color: #e8ecf4ff"}
+
+1. Less powerful: When the assumptions of parametric methods are met, non-parametric tests are generally less powerful
+1. May require larger sample sizes than parametric tests to achieve the same level of power.
+1. Provide few information about the population parameters than parametric tests.
+
+## [Assumptions of Parametric Tests]{style="background: #1c1c3aff; color: #e8ecf4ff"}
+
+1. [Normality]{style="background: #1f2937; color: #ffffff"} - This assumption states that the data should be approximately normally distributed.
+1. [Homogeneity of variances]{style="background: #1f2937; color: #ffffff"} - Also known as *homoscedasticity*, requires that the variances within each group being approximately equal.
+1. [Independence]{style="background: #1f2937; color: #ffffff"} - the observations should be independent of each other, with no systematic relationship between the values
+1. [Sample size]{style="background: #1f2937; color: #ffffff"} - 30 observations or more
+
+## [Normal distribution]{style="background: #1c1c3aff; color: #e8ecf4ff"}
+
++ Also known as Gaussian distribution or bell curve, is a probability distribution that is symmetrical around the mean.
++ It is characterized by:
+
+  - Bell shape: The distribution resembles a bell curve, with the peak representing the mean.
+  - Symmetry: The data is evenly distributed on both sides of the mean.
+  
++ Mean, median, and mode: Are equal in a normal distribution.
++ It is often tested using [shapiro test]{style="background: #1f2937; color: #ffffff"}
+
+## [Univariate tests]{style="background: #1c1c3aff; color: #e8ecf4ff"}
+
+[One-Sample]{style="background: #1f2937; color: #ffffff"}
+
++ One-sample parametric tests are statistical tests used to determine if the mean of a single sample differs from a known or hypothesized population mean
++ Suppose we have a sample of 30 student's test scores, and we want to test if the mean score is different from 75.
+
+
+## [One sample]{style="background: #1f2937; color: #ffffff"}
+
+::: {.panel-tabset}
+
+### Parametric test
+
+[One-sample t-test]{style="background: #1f2937; color: #ffffff"}
+
++ Used to determine if the mean of a  sample is significantly different from a known or hypothesized population mean.
+
+### Non-parametric test
+
+[Wilcoxon signed rank test]{style="background: #1f2937; color: #ffffff"}
+
++ A alternative of one sample t-test
++ Used to determine if the median of a  sample is significantly different from a known or hypothesized population mean.
+
+:::
+
+
+## [Bivariate tests--Two-Sample Test]{style="background: #1c1c3aff; color: #e8ecf4ff"}
+
++ Two-sample parametric tests are used to determine if there is a significant difference between the means of two independent groups.
+
++ Assumptions:
+
+1. Both samples are normally distributed.
+1. The samples are independent of each other.
+1. The data is measured at least at the interval level.
+1. Homogeneity of variances (equal variances in both groups).
+
+
+## [Bivariate tests--Two-Sample Test]{style="background: #1c1c3aff; color: #e8ecf4ff"}
+
+::: {.panel-tabset}
+
+### Parametric test
+
+[Two-sample t-test--Unpaired sample t-test]{style="background: #1f2937; color: #ffffff"}
+
++ Two-sample-t test is used to determine if there is a significant difference between the means of two independent groups.
+
+
+### Non-parametric test
+
+[Wilcoxon signed rank test]{style="background: #1f2937; color: #ffffff"}
+
++ A alternative of two sample t-test
++ Used to determine if the median of two  groups are significantly different among them.
+
+:::
+
+
+## [Bivariate tests--Two-Sample Test]{style="background: #1c1c3aff; color: #e8ecf4ff"}
+
+::: {.panel-tabset}
+
+### Parametric test
+
+[Paired Sample t-Test]{style="background: #1f2937; color: #ffffff"}
+
++ Used when comparing two related samples, such as measurements taken on the same subjects before and after an intervention.
++ For example, when comparing the growth performance of the same fish species before and after a certain treatment.
++ Or, We have weights of 30 fish measured before and after a feeding period, and we want to test if the feeding significantly increase the fish weights.
+
+### Non-parametric test
+
+[Wilcoxon signed rank test]{style="background: #1f2937; color: #ffffff"}
+
++ An alternative of paired sample t-test
++ Used to determine if the median of two  paired groups are significantly different among them.
+
+:::
+
+## [Bivariate tests]{style="background: #1c1c3aff; color: #e8ecf4ff"}
+
+::: callout-note
+The t-test is widely used in scientific research and data analysis to determine whether the differences observed between two groups are statistically significant or simply due to chance.
+
+:::
+
+## [Multivariate tests]{style="background: #1c1c3aff; color: #e8ecf4ff"}
+
++ Used to compare the means of three or more independent groups to determine if there is significant differences among them.
+
++ For instance, weights of fish from three different diets (Diet A, Diet B, Diet C), and we want to test if there are significant differences in the mean weights of fish fed these diets.
+
+## [Multivariate tests]{style="background: #1c1c3aff; color: #e8ecf4ff"}
+
+::: {.panel-tabset}
+
+### Parametric test
+
+[Analysis of Variance (ANOVA)]{style="background: #1f2937; color: #ffffff"}
+
++ ANOVA, or Analysis of Variance, is a statistical method used to determine whether there are significant differences between the means of three or more groups. 
+
++ It compares the variability within each group to the variability between groups to determine if the differences are statistically significant. 
+
++ ANOVA is commonly used in research studies to analyze the effects of different treatments or interventions on a particular outcome.
++ It can also be used to compare the means of different populations or to identify factors that may influence a particular variable. 
+
++ ANOVA is applied when you have three or more nominal variable and one numeric variable
+
++ The data must be normal distributed and there must be homogeneity of variance before applying anova test
+
+### Non-parametric test
+
+
+[Kruskal-Wallis rank sum test]{style="background: #1f2937; color: #ffffff"}
+
++ Kruskal-Wallis test, is a statistical method used to determine whether there are significant differences between the medians of three or more groups. 
++ It is used when data are non-normal and does not fit for ANOVA test
+
+:::
+

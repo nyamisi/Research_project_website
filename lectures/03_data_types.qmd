@@ -1,0 +1,446 @@
+---
+title: "AQ 399--Research Project"
+subtitle: "Data Types"
+author: "Nyamisi Peter"
+date: "2025-12-17"
+format: 
+    revealjs:
+      standalone: true
+      embed-resources: true
+      reference-location: document
+      theme: serif
+      highlight-style: ayu-mirage
+execute: 
+  echo: false
+  warning: false
+  message: false
+  comment: ""
+
+slide-number: true
+theme: "journal"
+code-fold: false
+scrollable: true
+code-line-numbers: true
+css: ../style.css
+---
+
+
+```{r}
+require(tidyverse)
+```
+
+## [What is Data]{style="background: #1c1c3aff; color: #e8ecf4ff"}
+
+- Data are individual facts, statistics, or items of information collected through observation, measurement, experimentation, or research.
+- Data can be **quantitative** (numerical values) or **qualitative** (descriptive/textual information).
+- Data is the raw material used to analyze, interpret, and draw conclusions about phenomena.
+
+## [Characteristics of Data]{style="background: #1c1c3aff; color: #e8ecf4ff"}
+
+- Factual and objective information collected systematically
+- Can be organized, processed, and analyzed to reveal patterns
+- Forms the foundation for evidence-based decision-making
+
+## [Importance of Data in Research]{style="background: #1c1c3aff; color: #e8ecf4ff"}
+
+**1. Evidence-Based Conclusions**
+
+- Data provides empirical evidence to test hypotheses and theories
+- Enables researchers to draw reliable conclusions supported by facts
+- Distinguishes scientific research from speculation or opinion
+
+**2. Informs decision-making**
+
+- In fisheries: Data on stock abundance guides sustainable harvest quotas
+- In conservation: Population trends inform species protection strategies
+- In management: Water quality data determines ecosystem health interventions
+
+**3. Identifies patterns and trends**
+
+- Reveals temporal changes (e.g., declining fish catches over time)
+- Shows spatial variation (e.g., species distribution across regions)
+- Uncovers relationships between variables
+
+**4. Ensures reproducibility**
+
+- Transparent data collection enables other researchers to verify findings
+- Allows replication of studies to confirm or challenge results
+- Essential for scientific credibility and peer review
+
+**5. Supports policy and management**
+
+- Aquatic resource managers rely on data for conservation planning
+- Government fisheries policies are based on stock assessment data
+- Environmental regulations use monitoring data
+
+## [Data in Aquatic Sciences - Examples]{style="background: #1c1c3aff; color: #e8ecf4ff"}
+
+- **Fish catch data**: Weight, species, location, time period
+- **Biological measurements**: Fish length, age, weight, reproductive status
+- **Water quality parameters**: Temperature, salinity, pH, dissolved oxygen, nutrients
+- **Population surveys**: Species abundance, density, distribution
+- **Environmental variables**: Rainfall, tide height, current speed
+- **Ecological data**: Habitat type, vegetation cover, predator-prey interactions
+
+## [Data Quality and Accuracy]{style="background: #1c1c3aff; color: #e8ecf4ff"}
+
+Quality data requires:
+
+- **Standardized collection procedures** to ensure consistency
+- **Accurate measurement instruments** properly calibrated
+- **Trained personnel** following established protocols
+- **Complete records** with proper documentation
+- **Timely verification** to catch and correct errors early
+- **Secure storage** to prevent loss or corruption
+
+::: {.callout-warning}
+Poor quality data leads to unreliable conclusions and flawed management decisions.
+
+:::
+
+
+## [Types of data]{style="background: #1c1c3aff; color: #e8ecf4ff"}
++ Data is the backbone of any statistical analysis.
++ There are several types of data used to represent different information and uses.
++ Data types;
+
+1. Numeric data
+1. Integer data
+1. Character/Nominal data
+1. Factor/Ordinal data
+
+## [Types of data]{style="background: #1c1c3aff; color: #e8ecf4ff"}
+[Numeric Data]{style="background: #1f2937; color: #ffffff"}
+
++ Most common type of data used in statistical analysis. 
++ Represent numbers with decimal places.
++ These data are measurable data.
++ Example of numeric data is length, weight, temperature, salinity, distance etc.
++ E.g 2.35, 35.5, 10.25, 50.36, 15.87, 25.8
+
+
+## [Types of data]{style="background: #1c1c3aff; color: #e8ecf4ff"}
+[Integer data]{style="background: #1f2937; color: #ffffff"}
+
++ Represent whole numbers with no decimal places
++ They include counting objects (frequency), representing years
++ Example: 1, 10, -50, 2022, 2023, 100
+
+## [Types of data]{style="background: #1c1c3aff; color: #e8ecf4ff"}
+
+[Character Data]{style="background: #1f2937; color: #ffffff"}
+
++ These are text data -- data with letters i.e names, lakes, species. 
++ They are also called nominal data
++ Examples:
+  
+  - Color -- blue, green, brown
+  - Species -- *L.niloticus, O. niloticus*
+  - Study sites -- Kunduchi, Kigamboni, Mbweni
+
+
+## [Types of data]{style="background: #1c1c3aff; color: #e8ecf4ff"}
+
+[Factor or Ordinal Data]{style="background: #1f2937; color: #ffffff"}
+
++ Represents data which are in categories.
++ They are represented by a set of distinct values called levels/categories or orders.
++ Represent variables such as;
+
+  - Gender -- Male or Female
+  - Seasons -- Dry or wet
+  - Tides -- high or low, spring or neap
+  - Blood type -- A, B, AB, or O
+
+
+
+## [Types of statistics]{style="background: #1c1c3aff; color: #e8ecf4ff"}
+Two types of statistics
+
+1. Descriptive statistics
+1. Inferential statistics
+
+## [Types of statistics]{style="background: #1c1c3aff; color: #e8ecf4ff"}
+
+[Descriptive statistics]{style="background: #1f2937; color: #ffffff"}
+
++ It involves summarizing and describing the main features of a dataset
++ E.g Central tendency, Dispersion of the data. 
++ The main goal of descriptive statistics is to provide a clear and concise summary of the data that can be easily understood by others.
+
+
+## [Aspects of descriptive statistics]{style="background: #1c1c3aff; color: #e8ecf4ff"}
+
+[Measures of the center/Central Tendency]{style="background: #1f2937; color: #ffffff"}
+
++ Mean: The average of all data points.
++ Median: The middle value when data is arranged in ascending/descending order.
++ Mode: The most frequently occurring value.
+
+## [Aspects of descriptive statistics]{style="background: #1c1c3aff; color: #e8ecf4ff"}
+
+[Measures of Dispersion]{style="background: #1f2937; color: #ffffff"}
+
+1. Range
+1. Quantile
+1. Inter quantile range (IQR)
+1. Variance
+1. Standard Deviation (SD)
+1. Standard error (se)
+1. Skewness
+1. Kurtosis
+
+## [Aspects of descriptive statistics]{style="background: #1c1c3aff; color: #e8ecf4ff"}
+
+[Range]{style="background: #1f2937; color: #ffffff"}
+
++ Range is the difference between the maximum and minimum values in a dataset.
+
+Example: 
+
+```{r}
+#| echo: true
+#| 
+mydata = c(3,6,9,12,15)
+range(mydata)
+```
+
+## [Aspects of descriptive statistics]{style="background: #1c1c3aff; color: #e8ecf4ff"}
+[Quantile]{style="background: #1f2937; color: #ffffff"}
+
++ Quantiles are values that divide a sorted dataset or probability distribution into equal-sized groups, showing where data falls relative to the whole set.
++ Quartiles divide data into four parts (Q1, Q2/Median, Q3).
++ The 0.25 quantile (25th percentile) marks the point below which 25% of the data lies
++ The 0.50 quantile/the median (50th percentile) marks the point below which 50% of the data lies
++ The 0.75 quantile (75th percentile) marks the point below which 75% of the data lies
+
+## [Aspects of descriptive statistics]{style="background: #1c1c3aff; color: #e8ecf4ff"}
+
+[Quantile]{style="background: #1f2937; color: #ffffff"}
+
+Example: 
+
+```{r}
+#| echo: true
+#| 
+mydata = c(3,6,9,12,15,18,21,24,27,30,33)
+quantile(mydata)
+
+```
+
+## [Aspects of descriptive statistics]{style="background: #1c1c3aff; color: #e8ecf4ff"}
+
+[Inter-Quantile Range (IQR)]{style="background: #1f2937; color: #ffffff"}
+
++ IQR is the difference between the 75th and 25th percentiles of the data.
++ Is the difference between the third and first quantile of the dataset
++ it is calculated as:
+
+$$IQR = Q3 - Q1$$
+
+## [Aspects of descriptive statistics]{style="background: #1c1c3aff; color: #e8ecf4ff"}
+
+[Variance]{style="background: #1f2937; color: #ffffff"}
+
++ Is the average of the squared differences from the mean.
++ It measures data spread in squared units, representing the average squared difference from the mean.
++  A low variance indicates that the data points are close to the mean, while a high value indicates the data points are more spread out.
++ It is expressed in squared units (e.g., meters squared if data is in meters).
++ It is denoted by symbol ($s^2$)
++ it is calculated as:
+
+$$Variance (s^2) = \frac{\sum_{i=1}^{n}(x-\bar{x})^2}{n-1}$$
+
+
+## [Aspects of descriptive statistics]{style="background: #1c1c3aff; color: #e8ecf4ff"}
+
+[Standard Deviation (SD)]{style="background: #1f2937; color: #ffffff"}
+
++ Standard deviation is the square root of the variance 
+
+$$SD (s) = \sqrt{Variance}$$
+
+Or
+
+$$
+SD (s) = \sqrt{s^2}
+$$
+
+Or
+
+ $$SD (s) = \sqrt\frac{\sum_{i=1}^{n}(x-\bar{x})^2}{n-1}$$
+
++ Have the same units as the original data (e.g., meters).
+
+
+## [Aspects of descriptive statistics]{style="background: #1c1c3aff; color: #e8ecf4ff"}
+
+[Standard error (se)]{style="background: #1f2937; color: #ffffff"}
+
++ Standard error is the standard deviation divide by the square root of the sample size.
++ It is calculated as:
+
+$$
+se = \frac{SD}{\sqrt{n}}
+$$
+
+Or
+
+$$
+se = \frac{s}{\sqrt{n}}
+$$
+
+## [Aspects of descriptive statistics]{style="background: #1c1c3aff; color: #e8ecf4ff"}
+
+[Skewness]{style="background: #1f2937; color: #ffffff"}
+
++ Skewness is a statistical measure of asymmetry distribution.
++ It indicates shift of the data points to one side of the distribution.
+
+## [Skewness]{style="background: #1c1c3aff; color: #e8ecf4ff"}
+
+::: {.columns}
+::: {.column}
+
+**Symmetric Distribution (Zero Skew)**
+
+- Mean = Median ≈ Mode
+- Data is evenly distributed on both sides
+- Bell-shaped curve (normal distribution)
+
+:::
+::: {.column}
+
+```{r}
+#| fig-width: 6
+#| fig-height: 4
+
+# Symmetric distribution
+set.seed(123)
+sample_sym = rnorm(n = 100, mean = 26, sd = 2) |> 
+  as_tibble() |> 
+  rename(value = value)
+
+sample_sym |> 
+  ggplot(aes(x = value)) +
+  geom_density(fill = "blue", alpha = 0.3, color = "black", linewidth = 1) +
+  geom_vline(xintercept = mean(sample_sym$value), color = "red", linetype = "dashed", linewidth = 1)+
+  geom_vline(xintercept = median(sample_sym$value), color = "green", linetype = "dashed", linewidth = 1)+
+  annotate("text", x = mean(sample_sym$value), y = 0.18, label = "Mean", color = "red", fontface = "bold", size = 3.5, hjust = -0.5)+
+  annotate("text", x = median(sample_sym$value), y = 0.16, label = "Median", color = "green", fontface = "bold", size = 3.5, hjust = -0.5)+
+  theme_minimal()+
+  theme(axis.text = element_text(color = "black", size = 12),
+        axis.title = element_text(color = "black", size = 12))+
+  labs(title = "Symmetric Distribution", x = "Value", y = "Density")+
+  annotate("text", x = 29, y = 0.15, label = "Mean ≈ Median", color = "darkred", size = 4)
+
+```
+
+:::
+:::
+
+## [Skewness]{style="background: #1c1c3aff; color: #e8ecf4ff"}
+
+::: {.columns}
+::: {.column}
+
+**Positive Skew (Right-Skew)**
+
+- Tail extends to the right with high outliers
+- Mean > Median > Mode
+- More values concentrated on the left side
+- Red line (Mean) is to the right of green line (Median)
+
+
+:::
+::: {.column}
+
+```{r}
+#| fig-width: 6
+#| fig-height: 4
+
+# Positive skew - right tail
+set.seed(442)
+sample_pos = c(rnorm(80, mean = 20, sd = 2), rnorm(20, mean = 35, sd = 3)) |> 
+  as_tibble() |> 
+  rename(value = value)
+
+sample_pos |> 
+  ggplot(aes(x = value)) +
+  geom_density(fill = "blue", alpha = 0.3, color = "black", linewidth = 1) +
+  geom_vline(xintercept = mean(sample_pos$value), color = "red", linetype = "dashed", linewidth = 1)+
+  geom_vline(xintercept = median(sample_pos$value), color = "green", linetype = "dashed", linewidth = 1)+
+  annotate("text", x = mean(sample_pos$value), y = 0.18, label = "Mean", color = "red", fontface = "bold", size = 3.5, hjust = -0.5)+
+  annotate("text", x = median(sample_pos$value), y = 0.16, label = "Median", color = "green", fontface = "bold", size = 3.5, hjust = -0.5)+
+  theme_minimal()+
+  theme(axis.text = element_text(color = "black", size = 12),
+        axis.title = element_text(color = "black", size = 12))+
+  labs(title = "Positive Skew (Right-Skewed)", x = "Value", y = "Density")+
+  annotate("text", x = 30, y = 0.15, label = "Mean > Median", color = "darkred", size = 4)
+
+```
+
+:::
+:::
+
+## [Skewness]{style="background: #1c1c3aff; color: #e8ecf4ff"}
+
+::: {.columns}
+::: {.column}
+
+**Negative Skew (Left-Skew)**
+
+- Tail extends to the left with low outliers
+- Mean < Median < Mode
+- More values concentrated on the right side
+- Red line (Mean) is to the left of green line (Median)
+:::
+
+::: {.column}
+
+```{r}
+#| fig-width: 6
+#| fig-height: 4
+
+# Negative skew - left tail
+set.seed(412)
+sample_neg = c(rnorm(80, mean = 30, sd = 2), rnorm(20, mean = 15, sd = 3)) |> 
+  as_tibble() |> 
+  rename(value = value)
+
+sample_neg |> 
+  ggplot(aes(x = value)) +
+  geom_density(fill = "blue", alpha = 0.3, color = "black", linewidth = 1) +
+  geom_vline(xintercept = mean(sample_neg$value), color = "red", linetype = "dashed", linewidth = 1)+
+  geom_vline(xintercept = median(sample_neg$value), color = "green", linetype = "dashed", linewidth = 1)+
+  annotate("text", x = mean(sample_neg$value), y = 0.18, label = "Mean", color = "red", fontface = "bold", size = 3.5, hjust = -0.5)+
+  annotate("text", x = median(sample_neg$value), y = 0.16, label = "Median", color = "green", fontface = "bold", size = 3.5, hjust = -0.5)+
+  theme_minimal()+
+  theme(axis.text = element_text(color = "black", size = 12),
+        axis.title = element_text(color = "black", size = 12))+
+  labs(title = "Negative Skew (Left-Skewed)", x = "Value", y = "Density")+
+  annotate("text", x = 20, y = 0.15, label = "Mean < Median", color = "darkred", size = 4)
+
+```
+
+:::
+:::
+
+
+## [Types of statistics]{style="background: #1c1c3aff; color: #e8ecf4ff"}
+
+[Inferential statistics]{style="background: #1f2937; color: #ffffff"}
+
++ Used to draw conclusion.
++ Most of inferential statistics falls either in; 
+
+  - Parametric i.e t-test, ANOVA 
+  - Non-parametric i.e Man-whitney test and Kruskal-wallis.
+  
++ The two (parametric & non parametric) use either numeric or integer data type
+
+
+
+
+
+

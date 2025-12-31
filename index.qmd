@@ -1,0 +1,78 @@
+---
+title: "Course Modules"
+subtitle: "AQ 399 -- Research Project"
+author: "Nyamisi Peter"
+format: html
+date: "today"
+execute: 
+  echo: false
+  warning: false
+  message: false
+  comment: ""
+code-fold: false
+code-line-numbers: true
+css: style.css
+---
+
+## Welcome to AQ 399 - Research Project
+
+The research project course explores critical topics in aquatic sciences, including fish population dynamics, sustainable fisheries management, aquatic ecosystem health, and data-driven approaches to conservation. Through this investigation, you'll learn how scientific research informs evidence-based management of aquatic resources.
+
+
+## Course Modules
+
+### Module 1: Introduction to Research Project
+- Overview of research in aquatic sciences
+- Importance of research projects
+- Research ethics and integrity
+- Understanding the research process
+
+### Module 2: Research Proposal Writting
+- Formulating research questions and hypotheses
+- Designing a research study
+- Selecting appropriate methodologies
+- Data collection and analysis planning
+- Writing a research proposal
+
+
+### Module 3: 
+  
+
+
+
+
+
+
+- **[Lecture 2: Advanced Data Topics](lectures/lecture2.html)** - Data quality, biological data collection, data management, effort standardization, gear selectivity, sampling design, and environmental data.
+
+
+
+## Learning Outcomes
+
+By the end of this research project, you will be able to:
+
+- Develop clear and testable research questions and hypotheses in aquatic sciences
+- Design and propose a rigorous research study appropriate to your research question
+- Select and justify appropriate methodologies for data collection and analysis
+- Conduct literature reviews and synthesize existing knowledge
+- Collect, manage, and analyze aquatic science data ethically and accurately
+- Interpret results and discuss implications for aquatic resource management
+- Communicate research findings effectively through written and oral presentations
+- Apply evidence-based approaches to aquatic conservation and management decisions
+
+## Course Materials
+
+All lecture materials are available in this course website. Each lecture includes:
+
+- Slide presentations (HTML format)
+- Key concepts and definitions
+- Data examples and case studies
+- References and further reading
+
+## Getting Started
+
+Select a module above to begin exploring the course content. Each lecture is self-contained but builds on previous material.
+
+---
+
+*Last updated: December 2025*

@@ -1,0 +1,719 @@
+[
+  {
+    "objectID": "lectures/04_inferential.html#types-of-statistics",
+    "href": "lectures/04_inferential.html#types-of-statistics",
+    "title": "AQ 399–Research Project",
+    "section": "Types of statistics",
+    "text": "Types of statistics\n\nDescriptive statistics\nInferential statistics"
+  },
+  {
+    "objectID": "lectures/04_inferential.html#descriptive-statistics",
+    "href": "lectures/04_inferential.html#descriptive-statistics",
+    "title": "AQ 399–Research Project",
+    "section": "Descriptive statistics",
+    "text": "Descriptive statistics\n\nUsed to summarize and describe the main features of a dataset.\nCommon descriptive statistics include measures of central tendency (mean, median, mode) and measures of variability (range, variance, standard deviation).\nThey provide a way to present data in a meaningful way, making it easier to understand patterns and trends.\nHowever, they do not allow for making inferences (conclusions) or predictions about a larger population based on the sample data."
+  },
+  {
+    "objectID": "lectures/04_inferential.html#inferential-statistics",
+    "href": "lectures/04_inferential.html#inferential-statistics",
+    "title": "AQ 399–Research Project",
+    "section": "Inferential statistics",
+    "text": "Inferential statistics\n\nUsed to draw conclusions about a population based on a sample of data.\nCommon inferential statistics include hypothesis testing, confidence intervals, and regression analysis.\nThey allow researchers to make predictions and generalizations about a larger population based on the sample data."
+  },
+  {
+    "objectID": "lectures/04_inferential.html#parametric-vs.-non-parametric",
+    "href": "lectures/04_inferential.html#parametric-vs.-non-parametric",
+    "title": "AQ 399–Research Project",
+    "section": "Parametric Vs. Non-parametric",
+    "text": "Parametric Vs. Non-parametric\n\nMost of inferential statistics falls either in;\n\nParametric i.e t-test, ANOVA\nNon-parametric i.e Man-whitney test and Kruskal-wallis.\n\nThe two (parametric & non parametric) use either numeric or integer data type\nParameter is any numerical quantity that characterize a given population\nStatistic is any numerical quantity that characterize a given sample drawn from the population"
+  },
+  {
+    "objectID": "lectures/04_inferential.html#parametric-tests",
+    "href": "lectures/04_inferential.html#parametric-tests",
+    "title": "AQ 399–Research Project",
+    "section": "Parametric tests",
+    "text": "Parametric tests\n\nNormally involve data expressed as numerical or integer and are restricted to data that;\n\n\nShow normal distribution patterns\nIndependent of one another\nAre of the same continuous scale of measurement (i.e cm, km, kg)\nHave homogeneity of variance (i.e similar variance) – for ANOVA"
+  },
+  {
+    "objectID": "lectures/04_inferential.html#advantages-of-parametric-tests",
+    "href": "lectures/04_inferential.html#advantages-of-parametric-tests",
+    "title": "AQ 399–Research Project",
+    "section": "Advantages of Parametric tests",
+    "text": "Advantages of Parametric tests\n\nMore powerful: When assumptions are met, parametric tests are more likely to detect a real effect than non-parametric tests.\nMore efficient: need smaller sample sizes to achieve the same level of power as non-parametric tests.\nEstimates population parameters: provide estimates of population mean, variance, and other parameters for further analysis."
+  },
+  {
+    "objectID": "lectures/04_inferential.html#disadvantages-of-parametric-tests",
+    "href": "lectures/04_inferential.html#disadvantages-of-parametric-tests",
+    "title": "AQ 399–Research Project",
+    "section": "Disadvantages of Parametric tests",
+    "text": "Disadvantages of Parametric tests\n\nSensitive to assumptions: can produce misleading results if assumptions are not met.\nLimited flexibility: are confined to the specific probability distribution.\nSensitive to outliers.\nMay not capture complex relationships: are not ideal for capturing complex non-linear relationships\nIt is affected by small sample sizes."
+  },
+  {
+    "objectID": "lectures/04_inferential.html#non-parametric-test",
+    "href": "lectures/04_inferential.html#non-parametric-test",
+    "title": "AQ 399–Research Project",
+    "section": "Non-parametric test",
+    "text": "Non-parametric test\n\nThere may be a situation when the data can not meet the assumptions and conditions\nThus can not use parametric statistical procedure\nIn such situation, we are bound to apply a non-parametric test"
+  },
+  {
+    "objectID": "lectures/04_inferential.html#non-parametric-test-1",
+    "href": "lectures/04_inferential.html#non-parametric-test-1",
+    "title": "AQ 399–Research Project",
+    "section": "Non-parametric test",
+    "text": "Non-parametric test\n\nAssumption free (Do not depend on data that are normally distributed)\nDo not depend on any distribution of the population\nDeals with small sample sizes\nAre user friendly compared with parametric test"
+  },
+  {
+    "objectID": "lectures/04_inferential.html#advantages-of-non-parametric-methods",
+    "href": "lectures/04_inferential.html#advantages-of-non-parametric-methods",
+    "title": "AQ 399–Research Project",
+    "section": "Advantages of Non-Parametric Methods",
+    "text": "Advantages of Non-Parametric Methods\n\nRobust to outliers: are not affected by outliers making them reliable for even noisy data.\nWidely applicable: can be used with a variety of data types, including ordinal, nominal, and continuous data.\nEasy to implement: are widely used making them suitable for a wide range of users."
+  },
+  {
+    "objectID": "lectures/04_inferential.html#disadvantages-of-non-parametric-methods",
+    "href": "lectures/04_inferential.html#disadvantages-of-non-parametric-methods",
+    "title": "AQ 399–Research Project",
+    "section": "Disadvantages of Non-Parametric Methods",
+    "text": "Disadvantages of Non-Parametric Methods\n\nLess powerful: When the assumptions of parametric methods are met, non-parametric tests are generally less powerful\nMay require larger sample sizes than parametric tests to achieve the same level of power.\nProvide few information about the population parameters than parametric tests."
+  },
+  {
+    "objectID": "lectures/04_inferential.html#assumptions-of-parametric-tests",
+    "href": "lectures/04_inferential.html#assumptions-of-parametric-tests",
+    "title": "AQ 399–Research Project",
+    "section": "Assumptions of Parametric Tests",
+    "text": "Assumptions of Parametric Tests\n\nNormality - This assumption states that the data should be approximately normally distributed.\nHomogeneity of variances - Also known as homoscedasticity, requires that the variances within each group being approximately equal.\nIndependence - the observations should be independent of each other, with no systematic relationship between the values\nSample size - 30 observations or more"
+  },
+  {
+    "objectID": "lectures/04_inferential.html#normal-distribution",
+    "href": "lectures/04_inferential.html#normal-distribution",
+    "title": "AQ 399–Research Project",
+    "section": "Normal distribution",
+    "text": "Normal distribution\n\nAlso known as Gaussian distribution or bell curve, is a probability distribution that is symmetrical around the mean.\nIt is characterized by:\n\nBell shape: The distribution resembles a bell curve, with the peak representing the mean.\nSymmetry: The data is evenly distributed on both sides of the mean.\n\nMean, median, and mode: Are equal in a normal distribution.\nIt is often tested using shapiro test"
+  },
+  {
+    "objectID": "lectures/04_inferential.html#univariate-tests",
+    "href": "lectures/04_inferential.html#univariate-tests",
+    "title": "AQ 399–Research Project",
+    "section": "Univariate tests",
+    "text": "Univariate tests\nOne-Sample\n\nOne-sample parametric tests are statistical tests used to determine if the mean of a single sample differs from a known or hypothesized population mean\nSuppose we have a sample of 30 student’s test scores, and we want to test if the mean score is different from 75."
+  },
+  {
+    "objectID": "lectures/04_inferential.html#one-sample",
+    "href": "lectures/04_inferential.html#one-sample",
+    "title": "AQ 399–Research Project",
+    "section": "One sample",
+    "text": "One sample\n\nParametric testNon-parametric test\n\n\nOne-sample t-test\n\nUsed to determine if the mean of a sample is significantly different from a known or hypothesized population mean.\n\n\n\nWilcoxon signed rank test\n\nA alternative of one sample t-test\nUsed to determine if the median of a sample is significantly different from a known or hypothesized population mean."
+  },
+  {
+    "objectID": "lectures/04_inferential.html#bivariate-teststwo-sample-test",
+    "href": "lectures/04_inferential.html#bivariate-teststwo-sample-test",
+    "title": "AQ 399–Research Project",
+    "section": "Bivariate tests–Two-Sample Test",
+    "text": "Bivariate tests–Two-Sample Test\n\nTwo-sample parametric tests are used to determine if there is a significant difference between the means of two independent groups.\nAssumptions:\n\n\nBoth samples are normally distributed.\nThe samples are independent of each other.\nThe data is measured at least at the interval level.\nHomogeneity of variances (equal variances in both groups)."
+  },
+  {
+    "objectID": "lectures/04_inferential.html#bivariate-teststwo-sample-test-1",
+    "href": "lectures/04_inferential.html#bivariate-teststwo-sample-test-1",
+    "title": "AQ 399–Research Project",
+    "section": "Bivariate tests–Two-Sample Test",
+    "text": "Bivariate tests–Two-Sample Test\n\nParametric testNon-parametric test\n\n\nTwo-sample t-test–Unpaired sample t-test\n\nTwo-sample-t test is used to determine if there is a significant difference between the means of two independent groups.\n\n\n\nWilcoxon signed rank test\n\nA alternative of two sample t-test\nUsed to determine if the median of two groups are significantly different among them."
+  },
+  {
+    "objectID": "lectures/04_inferential.html#bivariate-teststwo-sample-test-2",
+    "href": "lectures/04_inferential.html#bivariate-teststwo-sample-test-2",
+    "title": "AQ 399–Research Project",
+    "section": "Bivariate tests–Two-Sample Test",
+    "text": "Bivariate tests–Two-Sample Test\n\nParametric testNon-parametric test\n\n\nPaired Sample t-Test\n\nUsed when comparing two related samples, such as measurements taken on the same subjects before and after an intervention.\nFor example, when comparing the growth performance of the same fish species before and after a certain treatment.\nOr, We have weights of 30 fish measured before and after a feeding period, and we want to test if the feeding significantly increase the fish weights.\n\n\n\nWilcoxon signed rank test\n\nAn alternative of paired sample t-test\nUsed to determine if the median of two paired groups are significantly different among them."
+  },
+  {
+    "objectID": "lectures/04_inferential.html#bivariate-tests",
+    "href": "lectures/04_inferential.html#bivariate-tests",
+    "title": "AQ 399–Research Project",
+    "section": "Bivariate tests",
+    "text": "Bivariate tests\n\n\n\n\n\n\nNote\n\n\nThe t-test is widely used in scientific research and data analysis to determine whether the differences observed between two groups are statistically significant or simply due to chance."
+  },
+  {
+    "objectID": "lectures/04_inferential.html#multivariate-tests",
+    "href": "lectures/04_inferential.html#multivariate-tests",
+    "title": "AQ 399–Research Project",
+    "section": "Multivariate tests",
+    "text": "Multivariate tests\n\nUsed to compare the means of three or more independent groups to determine if there is significant differences among them.\nFor instance, weights of fish from three different diets (Diet A, Diet B, Diet C), and we want to test if there are significant differences in the mean weights of fish fed these diets."
+  },
+  {
+    "objectID": "lectures/04_inferential.html#multivariate-tests-1",
+    "href": "lectures/04_inferential.html#multivariate-tests-1",
+    "title": "AQ 399–Research Project",
+    "section": "Multivariate tests",
+    "text": "Multivariate tests\n\nParametric testNon-parametric test\n\n\nAnalysis of Variance (ANOVA)\n\nANOVA, or Analysis of Variance, is a statistical method used to determine whether there are significant differences between the means of three or more groups.\nIt compares the variability within each group to the variability between groups to determine if the differences are statistically significant.\nANOVA is commonly used in research studies to analyze the effects of different treatments or interventions on a particular outcome.\nIt can also be used to compare the means of different populations or to identify factors that may influence a particular variable.\nANOVA is applied when you have three or more nominal variable and one numeric variable\nThe data must be normal distributed and there must be homogeneity of variance before applying anova test\n\n\n\nKruskal-Wallis rank sum test\n\nKruskal-Wallis test, is a statistical method used to determine whether there are significant differences between the medians of three or more groups.\nIt is used when data are non-normal and does not fit for ANOVA test"
+  },
+  {
+    "objectID": "lectures/02_research_proposal_writing.html#what-is-a-research-proposal",
+    "href": "lectures/02_research_proposal_writing.html#what-is-a-research-proposal",
+    "title": "AQ 399–Research Project",
+    "section": "What is a Research Proposal",
+    "text": "What is a Research Proposal\n\nA research proposal is a detailed plan that outlines goals of a research project, significance of that project and methodology that will be used in the project.\nA research proposal is a first step that translates an idea into a structured, well-reasoned, and actionable plan for a research project."
+  },
+  {
+    "objectID": "lectures/02_research_proposal_writing.html#purpose-of-a-research-proposal",
+    "href": "lectures/02_research_proposal_writing.html#purpose-of-a-research-proposal",
+    "title": "AQ 399–Research Project",
+    "section": "Purpose of a Research Proposal",
+    "text": "Purpose of a Research Proposal\n\nTo clearly define research objectives and questions.\nTo justify the significance and relevance of the research.\nTo outline the methodology and approach for conducting the research.\nTo secure funding or approval for the research project.\nTo provide a roadmap for the research process."
+  },
+  {
+    "objectID": "lectures/02_research_proposal_writing.html#key-components-of-a-research-proposal",
+    "href": "lectures/02_research_proposal_writing.html#key-components-of-a-research-proposal",
+    "title": "AQ 399–Research Project",
+    "section": "Key Components of a Research Proposal",
+    "text": "Key Components of a Research Proposal\nA proposals MUST include the following;\n\nTitle\nIntroduction\n\nGeneral introduction and background\nProblem statement\nResearch objectives\nResearch questions/Hypotheses\nSignificance of the study\nLiterature review\n\nMaterials and Methods\n\nStudy area description\nStudy design\nData collection methods\nData analysis methods\n\nFinancial Budget\nTimeline (time frame)\nReferences"
+  },
+  {
+    "objectID": "lectures/02_research_proposal_writing.html#title",
+    "href": "lectures/02_research_proposal_writing.html#title",
+    "title": "AQ 399–Research Project",
+    "section": "Title",
+    "text": "Title\n\nThe title should be concise, descriptive, and informative.\nIt should clearly reflect the main focus of the research.\nFrom the title, the reader should be able to predict fairly accurately what the project will be about.\nAvoid using jargon or overly technical terms."
+  },
+  {
+    "objectID": "lectures/02_research_proposal_writing.html#title-1",
+    "href": "lectures/02_research_proposal_writing.html#title-1",
+    "title": "AQ 399–Research Project",
+    "section": "Title",
+    "text": "Title\nExamples of titles\n\nSpatial and temporal variation of seagrass species along Dar es Salaam and Tanga coastal waters\nInfluence physical chemical variables on the distribution and abundance of plankton along Dar es Salaam\nEffects of feeding intesity on growth performance of Tilapia fishes\nAssessing the impact of climate change on fish population dynamics in Lake Victoria”"
+  },
+  {
+    "objectID": "lectures/02_research_proposal_writing.html#introduction",
+    "href": "lectures/02_research_proposal_writing.html#introduction",
+    "title": "AQ 399–Research Project",
+    "section": "Introduction",
+    "text": "Introduction\n\nThis section must include the following:\n\nGeneral introduction\nStatement of Research Problem\nObjectives of the research\nHypotheses/Research questions\nSignificance of the study\nLiterature Review"
+  },
+  {
+    "objectID": "lectures/02_research_proposal_writing.html#general-introduction",
+    "href": "lectures/02_research_proposal_writing.html#general-introduction",
+    "title": "AQ 399–Research Project",
+    "section": "General Introduction",
+    "text": "General Introduction\nThe General Introduction sets the context and foundation for your research. It should:\n1. Provide Background Information\n\nExplain the broader topic and why it matters in in the field\nDiscuss the significance of the subject in the field of study\nIntroduce key concepts, theories, and frameworks relevant to your research\n\n2. Summarize Existing Literature\n\nReview what other researchers have discovered about this topic\nHighlight major findings, trends, and established knowledge in the field\nIdentify the most relevant and recent studies"
+  },
+  {
+    "objectID": "lectures/02_research_proposal_writing.html#general-introduction-1",
+    "href": "lectures/02_research_proposal_writing.html#general-introduction-1",
+    "title": "AQ 399–Research Project",
+    "section": "General Introduction…",
+    "text": "General Introduction…\n3. Identify the Knowledge Gap\n\nPoint out what is still unknown or unexplained\nExplain what previous studies have missed or left unresolved\nDemonstrate how your research will fill this gap (most critical part)\n\n4. State Your Research Contribution\n\nBriefly explain how your research addresses the identified gap\nConnect the gap to your specific research question or hypothesis\nEstablish the relevance and necessity of your study"
+  },
+  {
+    "objectID": "lectures/02_research_proposal_writing.html#general-introduction-2",
+    "href": "lectures/02_research_proposal_writing.html#general-introduction-2",
+    "title": "AQ 399–Research Project",
+    "section": "General Introduction…",
+    "text": "General Introduction…\nExample:\n“Seagrass ecosystems are vital nurseries for commercially important fish species. Previous studies have documented seagrass distribution along coastal Tanzania, but temporal variation in species composition remains poorly understood. This study will examine seasonal changes in seagrass communities to inform conservation strategies.”"
+  },
+  {
+    "objectID": "lectures/02_research_proposal_writing.html#statement-of-research-problem",
+    "href": "lectures/02_research_proposal_writing.html#statement-of-research-problem",
+    "title": "AQ 399–Research Project",
+    "section": "Statement of Research Problem",
+    "text": "Statement of Research Problem\n\nThe Statement of Research Problem is much more focused and direct.\nIts purpose is to clearly and explicity declare the specific problem that the research will investigate.\nIt is not about the general topic, but about a precise issue that needs to be solved or understood."
+  },
+  {
+    "objectID": "lectures/02_research_proposal_writing.html#statement-of-problem..",
+    "href": "lectures/02_research_proposal_writing.html#statement-of-problem..",
+    "title": "AQ 399–Research Project",
+    "section": "Statement of Problem..",
+    "text": "Statement of Problem..\n\nThe Statement of the Problem must:\n\nIdentify the problem\nMake a clear statement that a problem exists – Be direct and unambiguous.\nProvide evidence – Support your claim with data, citations, or observations that prove the problem is real and significant.\nShow a trend – If possible, present evidence of a trend that has led to the problem.\nDiscuss causes – Briefly mention the factors that are believed to be causing the problem."
+  },
+  {
+    "objectID": "lectures/02_research_proposal_writing.html#statement-of-problem..-1",
+    "href": "lectures/02_research_proposal_writing.html#statement-of-problem..-1",
+    "title": "AQ 399–Research Project",
+    "section": "Statement of Problem..",
+    "text": "Statement of Problem..\n\n\n\n\n\n\nImportant\n\n\n\nThe General Introduction shows what is known and what is missing, leading them toward the problem.\nThe Statement of Research Problem then focus on specific issue, defines it precisely, and justifies why it needs to be studied.\n\n\n\n\n\nExample:\n\n“Despite the recognized importance of seagrass ecosystems, there is a lack of comprehensive data on their seasonal dynamics along the Tanzanian coast. This knowledge gap hampers effective management and conservation efforts, as seasonal variations may significantly influence fish nursery habitats. Addressing this problem is crucial for sustaining fisheries and biodiversity in the region.”"
+  },
+  {
+    "objectID": "lectures/02_research_proposal_writing.html#objectives-of-the-research",
+    "href": "lectures/02_research_proposal_writing.html#objectives-of-the-research",
+    "title": "AQ 399–Research Project",
+    "section": "Objectives of the research",
+    "text": "Objectives of the research\n\nThis outline where the project is headed and what will be accomplished.\nObjectives should directly address the problem mentioned in the problem statement.\nThey should be very specific.\nIt includes both general and specific objectives."
+  },
+  {
+    "objectID": "lectures/02_research_proposal_writing.html#general-objective",
+    "href": "lectures/02_research_proposal_writing.html#general-objective",
+    "title": "AQ 399–Research Project",
+    "section": "General objective",
+    "text": "General objective\n\nThe general objective is what you want to achieve in your project.\nThis is the main goal or aim of your research project.\nExample\n\n\nTo assess the spatial and temporal variation of seagrass along Dar es Salaam and Tanga coastal waters\nTo investigate the influence of physical chemical variables on the distribution and abundance of plankton along Dar es Salaam\nTo assess the effects of feeding intesity on growth performance of Tilapia fishes"
+  },
+  {
+    "objectID": "lectures/02_research_proposal_writing.html#specific-objectives",
+    "href": "lectures/02_research_proposal_writing.html#specific-objectives",
+    "title": "AQ 399–Research Project",
+    "section": "Specific objectives",
+    "text": "Specific objectives\n\nThe specific objectives are the building blocks of the general objective.\nThese are activities which will be done in your research.\nExample\n\n\nTo determine variation of seagrass species at Dar es Salaam and Tanga\nTo determine seagrass percentage cover during the northeast and south east monsoon season at Dar es Salaam and Tanga coastal waters\nTo determine the pressures on seagrass species at Dar es Salaam and Tanga"
+  },
+  {
+    "objectID": "lectures/02_research_proposal_writing.html#hypothesesresearch-questions",
+    "href": "lectures/02_research_proposal_writing.html#hypothesesresearch-questions",
+    "title": "AQ 399–Research Project",
+    "section": "Hypotheses/Research questions",
+    "text": "Hypotheses/Research questions\n\nWhen writing your proposal, you may either use hypothesis or research question.\nA hypothesis is an assumption that is made based on some evidence of your research.\nA research hypothesis is the one which will be tested during data analysis.\nIn scientific research, hypotheses are normally stated in NULL and not in Alternative form."
+  },
+  {
+    "objectID": "lectures/02_research_proposal_writing.html#hypothesesresearch-questions-1",
+    "href": "lectures/02_research_proposal_writing.html#hypothesesresearch-questions-1",
+    "title": "AQ 399–Research Project",
+    "section": "Hypotheses/Research questions…",
+    "text": "Hypotheses/Research questions…\n\nA research question is a question that a study or research project aims to answer.\nThis question often addresses an issue or a problem, which, through analysis and interpretation of data, is answered in conclusion of the study.\nEvery specific objective, must have its own hypothesis or research question"
+  },
+  {
+    "objectID": "lectures/02_research_proposal_writing.html#hypothesesresearch-questions-2",
+    "href": "lectures/02_research_proposal_writing.html#hypothesesresearch-questions-2",
+    "title": "AQ 399–Research Project",
+    "section": "Hypotheses/Research questions…",
+    "text": "Hypotheses/Research questions…\n\nExamples of Hypotheses\n\n\nThere is no significant difference in seagrass species composition between Dar es Salaam and Tanga coastal waters\nThere is no significant difference in seagrass percentage cover during the northeast and south east monsoon season between Dar es Salaam and Tanga coastal waters"
+  },
+  {
+    "objectID": "lectures/02_research_proposal_writing.html#hypothesesresearch-questions-3",
+    "href": "lectures/02_research_proposal_writing.html#hypothesesresearch-questions-3",
+    "title": "AQ 399–Research Project",
+    "section": "Hypotheses/Research questions…",
+    "text": "Hypotheses/Research questions…\n\nExamples of research questions\n\n\nWhat is the difference in seagrass species at Dar es Salaam and Tanga?\nWhat is the difference in seagrass percentage cover between northeast and south east monsoon season at Dar es Salaam and Tanga?\nWhat are pressures on seagrass species at Dar es Salaam and Tanga?"
+  },
+  {
+    "objectID": "lectures/02_research_proposal_writing.html#significance-of-the-study",
+    "href": "lectures/02_research_proposal_writing.html#significance-of-the-study",
+    "title": "AQ 399–Research Project",
+    "section": "Significance of the study",
+    "text": "Significance of the study\n\nSignificance of the study refers to the importance of your research.\nWhile stating the significance, you must highlight the contribution or benefits of your research in science and in society.\nStart with broader importance, and narrowing it down to demonstrate the specific group that will benefit from your research."
+  },
+  {
+    "objectID": "lectures/02_research_proposal_writing.html#literature-review",
+    "href": "lectures/02_research_proposal_writing.html#literature-review",
+    "title": "AQ 399–Research Project",
+    "section": "Literature Review",
+    "text": "Literature Review\n\nA literature review is a comprehensive summary of previous research on a topic.\nThe literature review surveys scholarly articles, books, and other sources relevant to a particular area of research.\nThe review should enumerate, describe, summarize, objectively evaluate and clarify this previous research."
+  },
+  {
+    "objectID": "lectures/02_research_proposal_writing.html#literature-review..",
+    "href": "lectures/02_research_proposal_writing.html#literature-review..",
+    "title": "AQ 399–Research Project",
+    "section": "Literature Review..",
+    "text": "Literature Review..\n\nIt should give a theoretical base for the research and help the author determine the nature of the research.\n\nThe literature review acknowledges (citing) the work of previous researchers.\nIt is assumed that by mentioning a previous work in the field of study, that the author has read, evaluated, and assimilated that work into the work at hand."
+  },
+  {
+    "objectID": "lectures/02_research_proposal_writing.html#materials-and-methods",
+    "href": "lectures/02_research_proposal_writing.html#materials-and-methods",
+    "title": "AQ 399–Research Project",
+    "section": "Materials and Methods",
+    "text": "Materials and Methods\n\nThis section gives details on the materials and methods proposed that will be used when conducting the research.\nThe materials are tools, raw materials, subject and/or important chemicals used in your experiments.\nBasically these are important details of WHAT you use in your research.\nThe methods is HOW you conduct the research."
+  },
+  {
+    "objectID": "lectures/02_research_proposal_writing.html#materials-and-methods-1",
+    "href": "lectures/02_research_proposal_writing.html#materials-and-methods-1",
+    "title": "AQ 399–Research Project",
+    "section": "Materials and Methods…",
+    "text": "Materials and Methods…\n\nIt describes all the steps or procedures that will be done in order to achieve the research objectives, including the experimental design and data analysis.\nThis section must include the following;"
+  },
+  {
+    "objectID": "lectures/02_research_proposal_writing.html#study-site-or-area",
+    "href": "lectures/02_research_proposal_writing.html#study-site-or-area",
+    "title": "AQ 399–Research Project",
+    "section": "Study site or area",
+    "text": "Study site or area\n\nThis describe the location(s) where the proposed research will be carried out.\nThe details of the conditions and geographical characteristics and the map of the an area should also be included in this section."
+  },
+  {
+    "objectID": "lectures/02_research_proposal_writing.html#experimental-design-or-sampling-design",
+    "href": "lectures/02_research_proposal_writing.html#experimental-design-or-sampling-design",
+    "title": "AQ 399–Research Project",
+    "section": "Experimental design or sampling design",
+    "text": "Experimental design or sampling design\n\nThis is the step by step descriptions of where and how the experiment or the study will be conducted.\nThis is the setup of your research experiment.\nExplain how you will design your study or experiment, how often (frequency) will data be collected and for how long you will be collecting data."
+  },
+  {
+    "objectID": "lectures/02_research_proposal_writing.html#experimental-design-or-sampling-design-1",
+    "href": "lectures/02_research_proposal_writing.html#experimental-design-or-sampling-design-1",
+    "title": "AQ 399–Research Project",
+    "section": "[Experimental design or sampling design…]{",
+    "text": "[Experimental design or sampling design…]{\n\nThis section should be described precisely and in details; it must be reproducible.\nIf questionnaires will be used, samples of the proposed questionnaires should be presented."
+  },
+  {
+    "objectID": "lectures/02_research_proposal_writing.html#data-collection",
+    "href": "lectures/02_research_proposal_writing.html#data-collection",
+    "title": "AQ 399–Research Project",
+    "section": "Data collection",
+    "text": "Data collection\n\nExplain the type of data/variable which you will collected.\nShow the technique that will be used to collect data.\nIf you are using a method that has been validated; state the method and cite the author.\nIn case new methods or technique have been developed; describe it in details."
+  },
+  {
+    "objectID": "lectures/02_research_proposal_writing.html#data-analysis",
+    "href": "lectures/02_research_proposal_writing.html#data-analysis",
+    "title": "AQ 399–Research Project",
+    "section": "Data analysis",
+    "text": "Data analysis\n\nData analysis is a process of cleaning, transforming, presenting, visualizing and modeling data to discover useful information for decision-making.\nIt involves statistical analyses in order to draw conclusion based on your research objectives and hypotheses.\nThere are two types of statistical analysis – Descriptive statistics and Inferential statistics\nDescriptive statistics describes nature of the data or gives a summary of the data."
+  },
+  {
+    "objectID": "lectures/02_research_proposal_writing.html#data-analysis-1",
+    "href": "lectures/02_research_proposal_writing.html#data-analysis-1",
+    "title": "AQ 399–Research Project",
+    "section": "Data analysis…",
+    "text": "Data analysis…\n\nDescriptive statistics shows distribution and variation of the data.\nHowever, you can not make conclusion based on this type of statistics.\nInferential statistics is the type of statistics used to draw conclusion.\nThere are different types of inferential statistics; some are parametric such as t-test, ANOVA while some are non-parametric such as Man-whitney test and Kruskal-wallis."
+  },
+  {
+    "objectID": "lectures/02_research_proposal_writing.html#data-analysis-2",
+    "href": "lectures/02_research_proposal_writing.html#data-analysis-2",
+    "title": "AQ 399–Research Project",
+    "section": "Data analysis…",
+    "text": "Data analysis…\n\nThis section is very important when preparing your research proposal.\nState the type of statistical test which you will use to test each hypothesis.\nThe type of statistical software which you are going to use during analysis also have to be shown in this section."
+  },
+  {
+    "objectID": "lectures/02_research_proposal_writing.html#other-relevant-information",
+    "href": "lectures/02_research_proposal_writing.html#other-relevant-information",
+    "title": "AQ 399–Research Project",
+    "section": "Other relevant information",
+    "text": "Other relevant information\n\nThese includes:\n\nWork plan or Timeframe\nBudgeting and Financial arrangements"
+  },
+  {
+    "objectID": "lectures/02_research_proposal_writing.html#work-plan-or-timeframe",
+    "href": "lectures/02_research_proposal_writing.html#work-plan-or-timeframe",
+    "title": "AQ 399–Research Project",
+    "section": "Work plan or Timeframe",
+    "text": "Work plan or Timeframe\n\nA work plan is a schedule, chart or graph that summarizes different activities of a research project.\nEvery activity of your research must be included in this section from formulation of the research title to the final submission of the report."
+  },
+  {
+    "objectID": "lectures/02_research_proposal_writing.html#budgeting-and-financial-arrangements",
+    "href": "lectures/02_research_proposal_writing.html#budgeting-and-financial-arrangements",
+    "title": "AQ 399–Research Project",
+    "section": "Budgeting and Financial arrangements",
+    "text": "Budgeting and Financial arrangements\n\nFinancial budget will include all the cost needed to conduct and complete the study.\nTotal amount of cost should be broken up into specific amount."
+  },
+  {
+    "objectID": "lectures/02_research_proposal_writing.html#references",
+    "href": "lectures/02_research_proposal_writing.html#references",
+    "title": "AQ 399–Research Project",
+    "section": "References",
+    "text": "References\n\nThe reference section must contain an alphabetical list of all references cited in the text.\nUse Tanzania Journal of Science referencing style to cite and list the references.\n\n\n\n\n\n\n\nNote\n\n\n\nAll references cited in the document MUST appear in the reference list, and all in the reference list MUST be cited in the document."
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Course Modules",
+    "section": "",
+    "text": "The research project course explores critical topics in aquatic sciences, including fish population dynamics, sustainable fisheries management, aquatic ecosystem health, and data-driven approaches to conservation. Through this investigation, you’ll learn how scientific research informs evidence-based management of aquatic resources.",
+    "crumbs": [
+      "Home",
+      "Course Modules"
+    ]
+  },
+  {
+    "objectID": "index.html#welcome-to-aq-399---research-project",
+    "href": "index.html#welcome-to-aq-399---research-project",
+    "title": "Course Modules",
+    "section": "",
+    "text": "The research project course explores critical topics in aquatic sciences, including fish population dynamics, sustainable fisheries management, aquatic ecosystem health, and data-driven approaches to conservation. Through this investigation, you’ll learn how scientific research informs evidence-based management of aquatic resources.",
+    "crumbs": [
+      "Home",
+      "Course Modules"
+    ]
+  },
+  {
+    "objectID": "index.html#course-modules",
+    "href": "index.html#course-modules",
+    "title": "Course Modules",
+    "section": "Course Modules",
+    "text": "Course Modules\n\nModule 1: Introduction to Research Project\n\nOverview of research in aquatic sciences\nImportance of research projects\nResearch ethics and integrity\nUnderstanding the research process\n\n\n\nModule 2: Research Proposal Writting\n\nFormulating research questions and hypotheses\nDesigning a research study\nSelecting appropriate methodologies\nData collection and analysis planning\nWriting a research proposal\n\n\n\nModule 3:\n\nLecture 2: Advanced Data Topics - Data quality, biological data collection, data management, effort standardization, gear selectivity, sampling design, and environmental data.",
+    "crumbs": [
+      "Home",
+      "Course Modules"
+    ]
+  },
+  {
+    "objectID": "index.html#learning-outcomes",
+    "href": "index.html#learning-outcomes",
+    "title": "Course Modules",
+    "section": "Learning Outcomes",
+    "text": "Learning Outcomes\nBy the end of this research project, you will be able to:\n\nDevelop clear and testable research questions and hypotheses in aquatic sciences\nDesign and propose a rigorous research study appropriate to your research question\nSelect and justify appropriate methodologies for data collection and analysis\nConduct literature reviews and synthesize existing knowledge\nCollect, manage, and analyze aquatic science data ethically and accurately\nInterpret results and discuss implications for aquatic resource management\nCommunicate research findings effectively through written and oral presentations\nApply evidence-based approaches to aquatic conservation and management decisions",
+    "crumbs": [
+      "Home",
+      "Course Modules"
+    ]
+  },
+  {
+    "objectID": "index.html#course-materials",
+    "href": "index.html#course-materials",
+    "title": "Course Modules",
+    "section": "Course Materials",
+    "text": "Course Materials\nAll lecture materials are available in this course website. Each lecture includes:\n\nSlide presentations (HTML format)\nKey concepts and definitions\nData examples and case studies\nReferences and further reading",
+    "crumbs": [
+      "Home",
+      "Course Modules"
+    ]
+  },
+  {
+    "objectID": "index.html#getting-started",
+    "href": "index.html#getting-started",
+    "title": "Course Modules",
+    "section": "Getting Started",
+    "text": "Getting Started\nSelect a module above to begin exploring the course content. Each lecture is self-contained but builds on previous material.\n\nLast updated: December 2025",
+    "crumbs": [
+      "Home",
+      "Course Modules"
+    ]
+  },
+  {
+    "objectID": "lectures/01_intro_research_project.html#overview-of-research-project",
+    "href": "lectures/01_intro_research_project.html#overview-of-research-project",
+    "title": "AQ 399–Research Project",
+    "section": "Overview of Research Project",
+    "text": "Overview of Research Project\n\nThe research project is a comprehensive course designed to help students apply research methodologies to real-world problems.\nIt involves identifying a research problem, conducting a literature review, designing a study, collecting and analyzing data, and presenting findings.\nThe project encourages critical thinking, problem-solving, and effective communication skills.\nStudents will work independently with assistance from their supervisors and peers."
+  },
+  {
+    "objectID": "lectures/01_intro_research_project.html#what-is-research",
+    "href": "lectures/01_intro_research_project.html#what-is-research",
+    "title": "AQ 399–Research Project",
+    "section": "What is Research?",
+    "text": "What is Research?\n\nResearch is systematic and logical process that aims to answer questions, solve problems and expand our knowledge.\nIt involves problem formulation, data collection, organization, processing, analyzing, visualizing and interpreting data."
+  },
+  {
+    "objectID": "lectures/01_intro_research_project.html#project-objectives",
+    "href": "lectures/01_intro_research_project.html#project-objectives",
+    "title": "AQ 399–Research Project",
+    "section": "Project Objectives",
+    "text": "Project Objectives\nPrimary Objectives:\n\nApply rigorous research methodologies to real-world aquatic science problems\nDevelop and test hypotheses related to aquatic sciences and its related fields\nConduct comprehensive literature reviews to synthesize existing knowledge"
+  },
+  {
+    "objectID": "lectures/01_intro_research_project.html#project-objectives-1",
+    "href": "lectures/01_intro_research_project.html#project-objectives-1",
+    "title": "AQ 399–Research Project",
+    "section": "Project Objectives…",
+    "text": "Project Objectives…\nSecondary Objectives:\n\nDesign appropriate research studies with clear methodology and data collection plans\nCollect, manage, and analyze aquatic science data using statistical methods\nInterpret results and discuss implications for conservation and management\nCommunicate findings effectively through written reports and oral presentations"
+  },
+  {
+    "objectID": "lectures/01_intro_research_project.html#importance-of-research-projects",
+    "href": "lectures/01_intro_research_project.html#importance-of-research-projects",
+    "title": "AQ 399–Research Project",
+    "section": "Importance of research projects",
+    "text": "Importance of research projects\n\nResearch projects are essential for advancing knowledge and understanding in various fields.\nThey provide opportunities for students to develop critical thinking, problem-solving, and communication skills.\nResearch projects can lead to new discoveries, innovations, and solutions to real-world problems.\nThey also contribute to the academic and professional development of students."
+  },
+  {
+    "objectID": "lectures/01_intro_research_project.html#research-ethics-and-integrity",
+    "href": "lectures/01_intro_research_project.html#research-ethics-and-integrity",
+    "title": "AQ 399–Research Project",
+    "section": "Research ethics and integrity",
+    "text": "Research ethics and integrity\n\nResearch ethics and integrity are crucial components of any research project.\nStudents must adhere to ethical guidelines and principles when conducting research, including obtaining informed consent from participants, ensuring confidentiality, and avoiding plagiarism.\nIt is essential to maintain honesty and transparency in data collection, analysis, and reporting of findings.\nStudents should also be aware of potential conflicts of interest and address them appropriately."
+  },
+  {
+    "objectID": "lectures/01_intro_research_project.html#course-structure",
+    "href": "lectures/01_intro_research_project.html#course-structure",
+    "title": "AQ 399–Research Project",
+    "section": "Course Structure",
+    "text": "Course Structure\n\nThe research project course is structured into several modules, each focusing on different aspects of the research process.\nStudents will work on their research projects throughout the course, with regular check-ins and feedback from their supervisors.\nThe course culminates in a proposal and final presentation and report of the research findings."
+  },
+  {
+    "objectID": "lectures/01_intro_research_project.html#project-phases-and-timeline",
+    "href": "lectures/01_intro_research_project.html#project-phases-and-timeline",
+    "title": "AQ 399–Research Project",
+    "section": "Project Phases and Timeline",
+    "text": "Project Phases and Timeline\n\nComplete all project phases over two semesters with regular supervisor feedback\nFirst semester will focus on proposal development, literature review, and study design\nAfter proposal writting, students will present their proposals to the members of the school and will be graded based on their score\nSecond semester will involve data collection, analysis, and final report preparation\nFinal presentations will be conducted after completion of their research project during the second semester\nEach phase has specific milestones and deadlines to ensure timely progress and completion\nSubmission of a well-structured report will be conducted two weeks before the University Examination of the second semester"
+  },
+  {
+    "objectID": "lectures/01_intro_research_project.html#getting-started",
+    "href": "lectures/01_intro_research_project.html#getting-started",
+    "title": "AQ 399–Research Project",
+    "section": "Getting Started",
+    "text": "Getting Started\n\nTo get started with the research project, students should begin by identifying a research topic of interest.\nThey should conduct a preliminary literature review to understand the existing research in the field and identify gaps.\nStudents should also consider the feasibility of their research project, including available resources, time constraints, and ethical considerations.\nIt is essential to communicate with supervisors and seek guidance throughout the research process."
+  },
+  {
+    "objectID": "lectures/01_intro_research_project.html#understanding-the-research-process",
+    "href": "lectures/01_intro_research_project.html#understanding-the-research-process",
+    "title": "AQ 399–Research Project",
+    "section": "Understanding the research process",
+    "text": "Understanding the research process\nThe scientific research process is a systematic and iterative approach to investigating questions and solving problems:\n\nObservation & Question Formation - Identify phenomena and formulate research questions based on observations\nLiterature Review - Examine existing knowledge, theories, and findings related to your research question\nHypothesis Development - Propose testable predictions based on existing theory and evidence\nResearch Design - Plan methodology, sample size, data collection methods, and analysis approach\nData Collection - Gather empirical data systematically using appropriate methods and instruments\nData Analysis - Organize, examine, and interpret data using statistical and qualitative methods\nResults Interpretation - Draw conclusions about whether hypotheses are supported by evidence\nDiscussion - Compare findings with existing literature, discuss implications, limitations, and future directions\nCommunication - Share findings through reports, presentations, and peer review for scientific community scrutiny"
+  },
+  {
+    "objectID": "lectures/01_intro_research_project.html#key-principles",
+    "href": "lectures/01_intro_research_project.html#key-principles",
+    "title": "AQ 399–Research Project",
+    "section": "Key Principles",
+    "text": "Key Principles\n\nObjectivity and transparency in all phases\nReproducibility and peer review for validation\nIterative process that may require refinement and additional studies"
+  },
+  {
+    "objectID": "lectures/03_data_types.html#what-is-data",
+    "href": "lectures/03_data_types.html#what-is-data",
+    "title": "AQ 399–Research Project",
+    "section": "What is Data",
+    "text": "What is Data\n\nData are individual facts, statistics, or items of information collected through observation, measurement, experimentation, or research.\nData can be quantitative (numerical values) or qualitative (descriptive/textual information).\nData is the raw material used to analyze, interpret, and draw conclusions about phenomena."
+  },
+  {
+    "objectID": "lectures/03_data_types.html#characteristics-of-data",
+    "href": "lectures/03_data_types.html#characteristics-of-data",
+    "title": "AQ 399–Research Project",
+    "section": "Characteristics of Data",
+    "text": "Characteristics of Data\n\nFactual and objective information collected systematically\nCan be organized, processed, and analyzed to reveal patterns\nForms the foundation for evidence-based decision-making"
+  },
+  {
+    "objectID": "lectures/03_data_types.html#importance-of-data-in-research",
+    "href": "lectures/03_data_types.html#importance-of-data-in-research",
+    "title": "AQ 399–Research Project",
+    "section": "Importance of Data in Research",
+    "text": "Importance of Data in Research\n1. Evidence-Based Conclusions\n\nData provides empirical evidence to test hypotheses and theories\nEnables researchers to draw reliable conclusions supported by facts\nDistinguishes scientific research from speculation or opinion\n\n2. Informs decision-making\n\nIn fisheries: Data on stock abundance guides sustainable harvest quotas\nIn conservation: Population trends inform species protection strategies\nIn management: Water quality data determines ecosystem health interventions\n\n3. Identifies patterns and trends\n\nReveals temporal changes (e.g., declining fish catches over time)\nShows spatial variation (e.g., species distribution across regions)\nUncovers relationships between variables\n\n4. Ensures reproducibility\n\nTransparent data collection enables other researchers to verify findings\nAllows replication of studies to confirm or challenge results\nEssential for scientific credibility and peer review\n\n5. Supports policy and management\n\nAquatic resource managers rely on data for conservation planning\nGovernment fisheries policies are based on stock assessment data\nEnvironmental regulations use monitoring data"
+  },
+  {
+    "objectID": "lectures/03_data_types.html#data-in-aquatic-sciences---examples",
+    "href": "lectures/03_data_types.html#data-in-aquatic-sciences---examples",
+    "title": "AQ 399–Research Project",
+    "section": "Data in Aquatic Sciences - Examples",
+    "text": "Data in Aquatic Sciences - Examples\n\nFish catch data: Weight, species, location, time period\nBiological measurements: Fish length, age, weight, reproductive status\nWater quality parameters: Temperature, salinity, pH, dissolved oxygen, nutrients\nPopulation surveys: Species abundance, density, distribution\nEnvironmental variables: Rainfall, tide height, current speed\nEcological data: Habitat type, vegetation cover, predator-prey interactions"
+  },
+  {
+    "objectID": "lectures/03_data_types.html#data-quality-and-accuracy",
+    "href": "lectures/03_data_types.html#data-quality-and-accuracy",
+    "title": "AQ 399–Research Project",
+    "section": "Data Quality and Accuracy",
+    "text": "Data Quality and Accuracy\nQuality data requires:\n\nStandardized collection procedures to ensure consistency\nAccurate measurement instruments properly calibrated\nTrained personnel following established protocols\nComplete records with proper documentation\nTimely verification to catch and correct errors early\nSecure storage to prevent loss or corruption\n\n\n\n\n\n\n\nWarning\n\n\nPoor quality data leads to unreliable conclusions and flawed management decisions."
+  },
+  {
+    "objectID": "lectures/03_data_types.html#types-of-data",
+    "href": "lectures/03_data_types.html#types-of-data",
+    "title": "AQ 399–Research Project",
+    "section": "Types of data",
+    "text": "Types of data\n\nData is the backbone of any statistical analysis.\nThere are several types of data used to represent different information and uses.\nData types;\n\n\nNumeric data\nInteger data\nCharacter/Nominal data\nFactor/Ordinal data"
+  },
+  {
+    "objectID": "lectures/03_data_types.html#types-of-data-1",
+    "href": "lectures/03_data_types.html#types-of-data-1",
+    "title": "AQ 399–Research Project",
+    "section": "Types of data",
+    "text": "Types of data\nNumeric Data\n\nMost common type of data used in statistical analysis.\nRepresent numbers with decimal places.\nThese data are measurable data.\nExample of numeric data is length, weight, temperature, salinity, distance etc.\nE.g 2.35, 35.5, 10.25, 50.36, 15.87, 25.8"
+  },
+  {
+    "objectID": "lectures/03_data_types.html#types-of-data-2",
+    "href": "lectures/03_data_types.html#types-of-data-2",
+    "title": "AQ 399–Research Project",
+    "section": "Types of data",
+    "text": "Types of data\nInteger data\n\nRepresent whole numbers with no decimal places\nThey include counting objects (frequency), representing years\nExample: 1, 10, -50, 2022, 2023, 100"
+  },
+  {
+    "objectID": "lectures/03_data_types.html#types-of-data-3",
+    "href": "lectures/03_data_types.html#types-of-data-3",
+    "title": "AQ 399–Research Project",
+    "section": "Types of data",
+    "text": "Types of data\nCharacter Data\n\nThese are text data – data with letters i.e names, lakes, species.\nThey are also called nominal data\nExamples:\n\nColor – blue, green, brown\nSpecies – L.niloticus, O. niloticus\nStudy sites – Kunduchi, Kigamboni, Mbweni"
+  },
+  {
+    "objectID": "lectures/03_data_types.html#types-of-data-4",
+    "href": "lectures/03_data_types.html#types-of-data-4",
+    "title": "AQ 399–Research Project",
+    "section": "Types of data",
+    "text": "Types of data\nFactor or Ordinal Data\n\nRepresents data which are in categories.\nThey are represented by a set of distinct values called levels/categories or orders.\nRepresent variables such as;\n\nGender – Male or Female\nSeasons – Dry or wet\nTides – high or low, spring or neap\nBlood type – A, B, AB, or O"
+  },
+  {
+    "objectID": "lectures/03_data_types.html#types-of-statistics",
+    "href": "lectures/03_data_types.html#types-of-statistics",
+    "title": "AQ 399–Research Project",
+    "section": "Types of statistics",
+    "text": "Types of statistics\nTwo types of statistics\n\nDescriptive statistics\nInferential statistics"
+  },
+  {
+    "objectID": "lectures/03_data_types.html#types-of-statistics-1",
+    "href": "lectures/03_data_types.html#types-of-statistics-1",
+    "title": "AQ 399–Research Project",
+    "section": "Types of statistics",
+    "text": "Types of statistics\nDescriptive statistics\n\nIt involves summarizing and describing the main features of a dataset\nE.g Central tendency, Dispersion of the data.\nThe main goal of descriptive statistics is to provide a clear and concise summary of the data that can be easily understood by others."
+  },
+  {
+    "objectID": "lectures/03_data_types.html#aspects-of-descriptive-statistics",
+    "href": "lectures/03_data_types.html#aspects-of-descriptive-statistics",
+    "title": "AQ 399–Research Project",
+    "section": "Aspects of descriptive statistics",
+    "text": "Aspects of descriptive statistics\nMeasures of the center/Central Tendency\n\nMean: The average of all data points.\nMedian: The middle value when data is arranged in ascending/descending order.\nMode: The most frequently occurring value."
+  },
+  {
+    "objectID": "lectures/03_data_types.html#aspects-of-descriptive-statistics-1",
+    "href": "lectures/03_data_types.html#aspects-of-descriptive-statistics-1",
+    "title": "AQ 399–Research Project",
+    "section": "Aspects of descriptive statistics",
+    "text": "Aspects of descriptive statistics\nMeasures of Dispersion\n\nRange\nQuantile\nInter quantile range (IQR)\nVariance\nStandard Deviation (SD)\nStandard error (se)\nSkewness\nKurtosis"
+  },
+  {
+    "objectID": "lectures/03_data_types.html#aspects-of-descriptive-statistics-2",
+    "href": "lectures/03_data_types.html#aspects-of-descriptive-statistics-2",
+    "title": "AQ 399–Research Project",
+    "section": "Aspects of descriptive statistics",
+    "text": "Aspects of descriptive statistics\nRange\n\nRange is the difference between the maximum and minimum values in a dataset.\n\nExample:\n\nmydata = c(3,6,9,12,15)\nrange(mydata)\n\n[1]  3 15"
+  },
+  {
+    "objectID": "lectures/03_data_types.html#aspects-of-descriptive-statistics-3",
+    "href": "lectures/03_data_types.html#aspects-of-descriptive-statistics-3",
+    "title": "AQ 399–Research Project",
+    "section": "Aspects of descriptive statistics",
+    "text": "Aspects of descriptive statistics\nQuantile\n\nQuantiles are values that divide a sorted dataset or probability distribution into equal-sized groups, showing where data falls relative to the whole set.\nQuartiles divide data into four parts (Q1, Q2/Median, Q3).\nThe 0.25 quantile (25th percentile) marks the point below which 25% of the data lies\nThe 0.50 quantile/the median (50th percentile) marks the point below which 50% of the data lies\nThe 0.75 quantile (75th percentile) marks the point below which 75% of the data lies"
+  },
+  {
+    "objectID": "lectures/03_data_types.html#aspects-of-descriptive-statistics-4",
+    "href": "lectures/03_data_types.html#aspects-of-descriptive-statistics-4",
+    "title": "AQ 399–Research Project",
+    "section": "Aspects of descriptive statistics",
+    "text": "Aspects of descriptive statistics\nQuantile\nExample:\n\nmydata = c(3,6,9,12,15,18,21,24,27,30,33)\nquantile(mydata)\n\n  0%  25%  50%  75% 100% \n 3.0 10.5 18.0 25.5 33.0"
+  },
+  {
+    "objectID": "lectures/03_data_types.html#aspects-of-descriptive-statistics-5",
+    "href": "lectures/03_data_types.html#aspects-of-descriptive-statistics-5",
+    "title": "AQ 399–Research Project",
+    "section": "Aspects of descriptive statistics",
+    "text": "Aspects of descriptive statistics\nInter-Quantile Range (IQR)\n\nIQR is the difference between the 75th and 25th percentiles of the data.\nIs the difference between the third and first quantile of the dataset\nit is calculated as:\n\n\\[IQR = Q3 - Q1\\]"
+  },
+  {
+    "objectID": "lectures/03_data_types.html#aspects-of-descriptive-statistics-6",
+    "href": "lectures/03_data_types.html#aspects-of-descriptive-statistics-6",
+    "title": "AQ 399–Research Project",
+    "section": "Aspects of descriptive statistics",
+    "text": "Aspects of descriptive statistics\nVariance\n\nIs the average of the squared differences from the mean.\nIt measures data spread in squared units, representing the average squared difference from the mean.\nA low variance indicates that the data points are close to the mean, while a high value indicates the data points are more spread out.\nIt is expressed in squared units (e.g., meters squared if data is in meters).\nIt is denoted by symbol (\\(s^2\\))\nit is calculated as:\n\n\\[Variance (s^2) = \\frac{\\sum_{i=1}^{n}(x-\\bar{x})^2}{n-1}\\]"
+  },
+  {
+    "objectID": "lectures/03_data_types.html#aspects-of-descriptive-statistics-7",
+    "href": "lectures/03_data_types.html#aspects-of-descriptive-statistics-7",
+    "title": "AQ 399–Research Project",
+    "section": "Aspects of descriptive statistics",
+    "text": "Aspects of descriptive statistics\nStandard Deviation (SD)\n\nStandard deviation is the square root of the variance\n\n\\[SD (s) = \\sqrt{Variance}\\]\nOr\n\\[\nSD (s) = \\sqrt{s^2}\n\\]\nOr\n\\[SD (s) = \\sqrt\\frac{\\sum_{i=1}^{n}(x-\\bar{x})^2}{n-1}\\]\n\nHave the same units as the original data (e.g., meters)."
+  },
+  {
+    "objectID": "lectures/03_data_types.html#aspects-of-descriptive-statistics-8",
+    "href": "lectures/03_data_types.html#aspects-of-descriptive-statistics-8",
+    "title": "AQ 399–Research Project",
+    "section": "Aspects of descriptive statistics",
+    "text": "Aspects of descriptive statistics\nStandard error (se)\n\nStandard error is the standard deviation divide by the square root of the sample size.\nIt is calculated as:\n\n\\[\nse = \\frac{SD}{\\sqrt{n}}\n\\]\nOr\n\\[\nse = \\frac{s}{\\sqrt{n}}\n\\]"
+  },
+  {
+    "objectID": "lectures/03_data_types.html#aspects-of-descriptive-statistics-9",
+    "href": "lectures/03_data_types.html#aspects-of-descriptive-statistics-9",
+    "title": "AQ 399–Research Project",
+    "section": "Aspects of descriptive statistics",
+    "text": "Aspects of descriptive statistics\nSkewness\n\nSkewness is a statistical measure of asymmetry distribution.\nIt indicates shift of the data points to one side of the distribution."
+  },
+  {
+    "objectID": "lectures/03_data_types.html#skewness",
+    "href": "lectures/03_data_types.html#skewness",
+    "title": "AQ 399–Research Project",
+    "section": "Skewness",
+    "text": "Skewness\n\n\nSymmetric Distribution (Zero Skew)\n\nMean = Median ≈ Mode\nData is evenly distributed on both sides\nBell-shaped curve (normal distribution)"
+  },
+  {
+    "objectID": "lectures/03_data_types.html#skewness-1",
+    "href": "lectures/03_data_types.html#skewness-1",
+    "title": "AQ 399–Research Project",
+    "section": "Skewness",
+    "text": "Skewness\n\n\nPositive Skew (Right-Skew)\n\nTail extends to the right with high outliers\nMean &gt; Median &gt; Mode\nMore values concentrated on the left side\nRed line (Mean) is to the right of green line (Median)"
+  },
+  {
+    "objectID": "lectures/03_data_types.html#skewness-2",
+    "href": "lectures/03_data_types.html#skewness-2",
+    "title": "AQ 399–Research Project",
+    "section": "Skewness",
+    "text": "Skewness\n\n\nNegative Skew (Left-Skew)\n\nTail extends to the left with low outliers\nMean &lt; Median &lt; Mode\nMore values concentrated on the right side\nRed line (Mean) is to the left of green line (Median)"
+  },
+  {
+    "objectID": "lectures/03_data_types.html#types-of-statistics-2",
+    "href": "lectures/03_data_types.html#types-of-statistics-2",
+    "title": "AQ 399–Research Project",
+    "section": "Types of statistics",
+    "text": "Types of statistics\nInferential statistics\n\nUsed to draw conclusion.\nMost of inferential statistics falls either in;\n\nParametric i.e t-test, ANOVA\nNon-parametric i.e Man-whitney test and Kruskal-wallis.\n\nThe two (parametric & non parametric) use either numeric or integer data type"
+  }
+]
